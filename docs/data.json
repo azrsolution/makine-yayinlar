@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:58:02+00:00",
+ "updated": "2026-12-11T18:20:51+00:00",
  "source": "https://unis.karabuk.edu.tr/birim/calismalar/makine-muhendisligi/id=2_Cp8uEJO_74",
  "unit": "Makine Mühendisliği",
  "years": [
@@ -36,8 +36,8 @@
   160,
   175,
   192,
-  199,
-  235,
+  197,
+  236,
   206
  ],
  "bildiri": [
@@ -71,10 +71,10 @@
   223,
   234,
   147,
-  248,
+  247,
   244,
   308,
-  318,
+  315,
   444,
   279
  ],
@@ -94,8 +94,8 @@
    56,
    92,
    96,
-   107,
-   142,
+   105,
+   143,
    117
   ],
   "SCI / SSCI": [
@@ -195,10 +195,54 @@
   ]
  },
  "totals": {
-  "yayin": 3532,
-  "makale": 1823
+  "yayin": 3528,
+  "makale": 1822
  },
  "featured": [
+  {
+   "title": "Thermomechanical vibration behavior of novel embedded doubly curved sandwich plates with a metal foam core and hybrid metal/ceramic face layers",
+   "journal": "Acta Mechanica",
+   "authors": "Selman KAHRAMAN, Yusuf BAHÇACI, İsmail ESEN",
+   "dept_authors": [
+    "Selman KAHRAMAN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJOvCpS_2/thermomechanical-vibration-behavior-of-novel-embedded-doubly-curved-sandwich-plates-with-a-metal-foam-core-and-hybrid-metalceramic-face-layers"
+  },
+  {
+   "title": "Magnesium Hydroxide Nano Additives in 3rd Generation Biodiesel for Cleaner, More Efficient Engine Operation",
+   "journal": "Energy",
+   "authors": "Arif SAVAŞ, Samet USLU, Rahman ÇALHAN, Ahmet CANAN, Ramazan ŞENER",
+   "dept_authors": [
+    "Rahman ÇALHAN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0qD3Cu_5/magnesium-hydroxide-nano-additives-in-3rd-generation-biodiesel-for-cleaner-more-efficient-engine-operation"
+  },
+  {
+   "title": "Impact of magnetic field on sandwich nanoplates with FGM face layers and auxetic core layer thermal buckling",
+   "journal": "Journal of Thermal Stresses",
+   "authors": "Sena KABAVE KILINÇARSLAN, Muhammed SALİH GÜL, İsmail ESEN",
+   "dept_authors": [
+    "Muhammed SALİH GÜL"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_Dp4qCp8_80/impact-of-magnetic-field-on-sandwich-nanoplates-with-fgm-face-layers-and-auxetic-core-layer-thermal-buckling"
+  },
+  {
+   "title": "Systematic reduction of size deviations between injected and designed products and effects of process parameters on warpage",
+   "journal": "Proceedings of the Institution of Mechanical Engineers Part L Journal of Materials Design and Applications",
+   "authors": "Hakan MADEN, Cevdet GÖLOĞLU",
+   "dept_authors": [
+    "Cevdet GÖLOĞLU"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ4vDZC_38/systematic-reduction-of-size-deviations-between-injected-and-designed-products-and-effects-of-process-parameters-on-warpage"
+  },
   {
    "title": "Temperature and grain boundary dependent tensile behavior of 90Mg-5Zn-5Al alloy: a molecular dynamics study",
    "journal": "MULTIDISCIPLINE MODELING IN MATERIALS AND STRUCTURES",
@@ -277,17 +321,6 @@
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZGtE3W_52/green-fuel-innovation-for-renewable-energy-engine-response-optimization-of-batio3-modified-spirulina-microalgae-biodiesel-3rd-generation-diesel-blends-with-rsm"
   },
   {
-   "title": "Magnesium Hydroxide Nano Additives in 3rd Generation Biodiesel for Cleaner, More Efficient Engine Operation",
-   "journal": "Energy",
-   "authors": "Arif SAVAŞ, Samet USLU, Rahman ÇALHAN, Ahmet CANAN, Ramazan ŞENER",
-   "dept_authors": [
-    "Rahman ÇALHAN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0qD3Cu_5/magnesium-hydroxide-nano-additives-in-3rd-generation-biodiesel-for-cleaner-more-efficient-engine-operation"
-  },
-  {
    "title": "The effect of PWHT on the mechanical properties of HHA 500 armor steel welds",
    "journal": "Proceedings of the Institution of Mechanical Engineers Part E Journal of Process Mechanical Engineering",
    "authors": "Hayriye ERTEK EMRE, Serkan KEÇE, Ramazan KAÇAR, Samet NOHUTÇU",
@@ -297,17 +330,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DJKrDpS_94/the-effect-of-pwht-on-the-mechanical-properties-of-hha-500-armor-steel-welds"
-  },
-  {
-   "title": "Impact of magnetic field on sandwich nanoplates with FGM face layers and auxetic core layer thermal buckling",
-   "journal": "Journal of Thermal Stresses",
-   "authors": "Sena KABAVE KILINÇARSLAN, Muhammed SALİH GÜL, İsmail ESEN",
-   "dept_authors": [
-    "Muhammed SALİH GÜL"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_Dp4qCp8_80/impact-of-magnetic-field-on-sandwich-nanoplates-with-fgm-face-layers-and-auxetic-core-layer-thermal-buckling"
   },
   {
    "title": "Behavior of Thermal Vibration for Piezoelectric Smart Sandwich Nanoplates With Anti‐Tetra‐Chiral Auxetic Metamaterial Core",
@@ -396,28 +418,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4sCJ4_18/exploring-the-effect-of-ultrasonic-vibrations-on-the-thermohydraulic-performance-in-a-minichannel-heat-sink-numerical-analysis-of-experimental-results"
-  },
-  {
-   "title": "Investigation of latent heat storage performance of a solar collector incorporating dimpled dendritic fins and nano-additive phase change material",
-   "journal": "Energy",
-   "authors": "Emrehan GÜRSOY, Hüseyin KAYA, Mehmet GÜRDAL, Engin GEDİK",
-   "dept_authors": [
-    "Engin GEDİK"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ8rD38_3/investigation-of-latent-heat-storage-performance-of-a-solar-collector-incorporating-dimpled-dendritic-fins-and-nano-additive-phase-change-material"
-  },
-  {
-   "title": "Enhancing Electrochemical Corrosion Resistance of Epoxy Coatings on Magnesium Alloy in Saline Solution via Integration of ZnO Nanoparticles and Graphene Oxide Nanosheets",
-   "journal": "Journal of Materials Engineering and Performance",
-   "authors": "Khaled A. JİLO, Khaled M. N. CHAHROUR, Hayrettin AHLATCI, Ahmed Abdel NAZEER",
-   "dept_authors": [
-    "Hayrettin AHLATCI"
-   ],
-   "year": 2026,
-   "index": "SCI",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZKrD3K_41/enhancing-electrochemical-corrosion-resistance-of-epoxy-coatings-on-magnesium-alloy-in-saline-solution-via-integration-of-zno-nanoparticles-and-graphene-oxide-nanosheets"
   }
  ]
 }
