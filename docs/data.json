@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:20:51+00:00",
+ "updated": "2026-12-12T16:59:38+00:00",
  "source": "https://unis.karabuk.edu.tr/birim/calismalar/makine-muhendisligi/id=2_Cp8uEJO_74",
  "unit": "Makine Mühendisliği",
  "years": [
@@ -25,20 +25,20 @@
   31,
   35,
   29,
-  51,
+  52,
   38,
   52,
   53,
   71,
   83,
   93,
-  120,
+  121,
   160,
   175,
   192,
   197,
   236,
-  206
+  209
  ],
  "bildiri": [
   13,
@@ -46,37 +46,37 @@
   30,
   32,
   57,
-  77,
+  74,
   129,
   193,
-  131,
-  131,
+  132,
+  132,
   26,
-  82,
+  84,
   55,
   95,
   100,
   189,
-  60
+  61
  ],
  "toplam": [
   47,
   71,
   60,
-  84,
+  85,
   98,
-  137,
+  134,
   187,
   272,
-  223,
-  234,
-  147,
-  247,
+  224,
+  235,
+  148,
+  249,
   244,
   308,
   315,
   444,
-  279
+  284
  ],
  "endeks": {
   "SCI-E": [
@@ -95,7 +95,7 @@
    92,
    96,
    105,
-   143,
+   142,
    117
   ],
   "SCI / SSCI": [
@@ -109,13 +109,13 @@
    7,
    8,
    17,
-   9,
+   10,
    16,
    11,
    23,
    22,
-   20,
-   34
+   21,
+   35
   ],
   "ESCI": [
    0,
@@ -134,7 +134,7 @@
    21,
    20,
    15,
-   25
+   26
   ],
   "Scopus": [
    2,
@@ -144,7 +144,7 @@
    4,
    4,
    4,
-   10,
+   9,
    10,
    7,
    1,
@@ -153,7 +153,7 @@
    8,
    11,
    13,
-   5
+   6
   ],
   "TR Dizin": [
    2,
@@ -178,11 +178,11 @@
    18,
    15,
    12,
-   16,
+   17,
    14,
    15,
    19,
-   25,
+   26,
    28,
    20,
    27,
@@ -195,10 +195,98 @@
   ]
  },
  "totals": {
-  "yayin": 3528,
-  "makale": 1822
+  "yayin": 3537,
+  "makale": 1827
  },
  "featured": [
+  {
+   "title": "Evaluating the Roth and Dyspnea severity score for emergency department discharge in exacerbations of chronic obstructive pulmonary disease",
+   "journal": "The American Journal of Emergency Medicine",
+   "authors": "Mümin Murat YAZICI, İsmail ATAŞ, Gülcan Nur YILMAZ, Senem Derya TATAR, Ahmet Nurhak ÇAKIR, Enes KILINÇ, Ensar TOPALOĞLU, Utku Sarp CERİT, Meryem KAÇAN, Bünyamin Onur HARMANCI, İbrahim Boğaçhan SOLAK, Ali ÇELİK, Özlem BİLİR",
+   "dept_authors": [
+    "Enes KILINÇ"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0sDZ0o_21/evaluating-the-roth-and-dyspnea-severity-score-for-emergency-department-discharge-in-exacerbations-of-chronic-obstructive-pulmonary-disease"
+  },
+  {
+   "title": "Enhancement of Electrical Conductivity in Graphite through Chemical Surface Functionalization: A Structural and Physicochemical Study",
+   "journal": "Journal of Materials Engineering and Performance",
+   "authors": "Hatice Yaprak AYDIN, Murat AYDIN",
+   "dept_authors": [
+    "Murat AYDIN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0nDJ4t_9/enhancement-of-electrical-conductivity-in-graphite-through-chemical-surface-functionalization-a-structural-and-physicochemical-study"
+  },
+  {
+   "title": "Investigation of the Influence of Machining Parameters on Surface Roughness in Turning Operations and Machine Learning Application",
+   "journal": "Tehnicki Vjesnik",
+   "authors": "Metin ZEYVELİ, Murat AYDIN",
+   "dept_authors": [
+    "Metin ZEYVELİ"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZKrCpG_97/investigation-of-the-influence-of-machining-parameters-on-surface-roughness-in-turning-operations-and-machine-learning-application"
+  },
+  {
+   "title": "Enhanced photovoltaic solar harvesting via simultaneous single-axis automated tracking",
+   "journal": "Journal of Thermal Analysis and Calorimetry",
+   "authors": "Berkay SELAMOGLU, Selçuk SELİMLİ, Ertugrul ERDOGDU",
+   "dept_authors": [
+    "Selçuk SELİMLİ"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3GpCJG_15/enhanced-photovoltaic-solar-harvesting-via-simultaneous-single-axis-automated-tracking"
+  },
+  {
+   "title": "Machine Learning-Driven Prediction and Optimization of Mechanical Properties of Selective Laser Melting-Produced Ti-Grade 5 Implants",
+   "journal": "Journal of Materials Engineering and Performance",
+   "authors": "Tolga MERAL, Ahmet FATİH YILMAZ, Mehmet ERDİ KORKMAZ, Mustafa GÜNAY",
+   "dept_authors": [
+    "Ahmet FATİH YILMAZ"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZKvDJG_64/machine-learning-driven-prediction-and-optimization-of-mechanical-properties-of-selective-laser-melting-produced-ti-grade-5-implants"
+  },
+  {
+   "title": "Cryogenic Treatment and Cutting Speed Effects on Tool Life in ER7 Train Wheel Machining",
+   "journal": "Journal of Materials Engineering and Performance",
+   "authors": "Semih DOĞAN, Abdullah UĞUR, Hasan GÖKKAYA, Ali Riza MOTORCU, Gökhan SUR",
+   "dept_authors": [
+    "Gökhan SUR"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZOuDZ0_60/cryogenic-treatment-and-cutting-speed-effects-on-tool-life-in-er7-train-wheel-machining"
+  },
+  {
+   "title": "Exploring the effect of ultrasonic vibrations on the thermohydraulic performance in a minichannel heat sink: Numerical analysis of experimental results",
+   "journal": "Energy Conversion and Management",
+   "authors": "Abdulmajeed ALENEZİ, Emrehan GÜRSOY, Alper ERGÜN, Patrick PHELAN, Engin GEDİK",
+   "dept_authors": [
+    "Alper ERGÜN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4sCJ4_18/exploring-the-effect-of-ultrasonic-vibrations-on-the-thermohydraulic-performance-in-a-minichannel-heat-sink-numerical-analysis-of-experimental-results"
+  },
+  {
+   "title": "Impact of Zirconium Content on Phase Structure and Corrosion Properties of NiTi-Based Shape Memory Alloys",
+   "journal": "Journal of Materials Engineering and Performance",
+   "authors": "Badegül TUNÇAY, Harun ÇUĞ, Tansel TUNÇAY, Katarzyna CESARZ-ANDRACZKE, Dursun ÖZYÜREK",
+   "dept_authors": [
+    "Harun ÇUĞ"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4sCZK_57/impact-of-zirconium-content-on-phase-structure-and-corrosion-properties-of-niti-based-shape-memory-alloys"
+  },
   {
    "title": "Thermomechanical vibration behavior of novel embedded doubly curved sandwich plates with a metal foam core and hybrid metal/ceramic face layers",
    "journal": "Acta Mechanica",
@@ -330,94 +418,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DJKrDpS_94/the-effect-of-pwht-on-the-mechanical-properties-of-hha-500-armor-steel-welds"
-  },
-  {
-   "title": "Behavior of Thermal Vibration for Piezoelectric Smart Sandwich Nanoplates With Anti‐Tetra‐Chiral Auxetic Metamaterial Core",
-   "journal": "ZAMM Zeitschrift Fur Angewandte Mathematik Und Mechanik",
-   "authors": "Mehmet TAYYİP ÖZDEMİR, Muhammed SALİH GÜL, Turan DAŞ, İsmail ESEN",
-   "dept_authors": [
-    "Mehmet TAYYİP ÖZDEMİR"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJarCZG_82/behavior-of-thermal-vibration-for-piezoelectric-smart-sandwich-nanoplates-with-antitetrachiral-auxetic-metamaterial-core"
-  },
-  {
-   "title": "Investigation of Abrasive Wear Performance of AA7075/SiC Metal Matrix Composites Under Different Lubrication Conditions",
-   "journal": "Arabian Journal for Science and Engineering",
-   "authors": "Sani SAĞLAM, Ahmet EMRAH ERDOĞDU",
-   "dept_authors": [
-    "Ahmet EMRAH ERDOĞDU"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZapEJO_89/investigation-of-abrasive-wear-performance-of-aa7075sic-metal-matrix-composites-under-different-lubrication-conditions"
-  },
-  {
-   "title": "Non-covalent SDS adsorption at 2D-layered graphene nanoplatelet/epoxy interfaces: implications for dispersion and thermal/electrical transport in CFRP laminates",
-   "journal": "Surfaces and Interfaces",
-   "authors": "Muhammed EMİN ARI, Cahit BİLGİ, Bilge DEMİR",
-   "dept_authors": [
-    "Bilge DEMİR"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E38tCZW_36/non-covalent-sds-adsorption-at-2d-layered-graphene-nanoplateletepoxy-interfaces-implications-for-dispersion-and-thermalelectrical-transport-in-cfrp-laminates"
-  },
-  {
-   "title": "Experimental investigation and optimization of the effects of SLM parameters on surface quality, geometric tolerances, microstructure and mechanical properties of CoCrMo dental alloys",
-   "journal": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science",
-   "authors": "Adem ŞAHİN, Barış ÖZLÜ, Halil DEMİR, Süleyman GÜNDÜZ",
-   "dept_authors": [
-    "Süleyman GÜNDÜZ"
-   ],
-   "year": 2026,
-   "index": "SCI",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZKpCpK_99/experimental-investigation-and-optimization-of-the-effects-of-slm-parameters-on-surface-quality-geometric-tolerances-microstructure-and-mechanical-properties-of-cocrmo-dental-alloys"
-  },
-  {
-   "title": "Effect of precipitate-controlled microstructures on machinability of continuously cooled low-carbon high-strength low-alloy steel",
-   "journal": "Proceedings of the Institution of Mechanical Engineers Part E Journal of Process Mechanical Engineering",
-   "authors": "Emre ALAN, Muharrem GÜRGEN, Barış ÖZLÜ, Süleyman GÜNDÜZ, Halil DEMİR",
-   "dept_authors": [
-    "Halil DEMİR"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E30uCZG_13/effect-of-precipitate-controlled-microstructures-on-machinability-of-continuously-cooled-low-carbon-high-strength-low-alloy-steel"
-  },
-  {
-   "title": "An experimental investigation on improving combustion characteristics and environmental effects of biodiesel-diesel blend with multi-walled carbon nanotubes",
-   "journal": "Fuel",
-   "authors": "Mehmet ÇELİK",
-   "dept_authors": [
-    "Mehmet ÇELİK"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ0vD3G_14/an-experimental-investigation-on-improving-combustion-characteristics-and-environmental-effects-of-biodiesel-diesel-blend-with-multi-walled-carbon-nanotubes"
-  },
-  {
-   "title": "Turbulent thermal-magneto convection in a teardrop-shaped dimpled tube: An experimental and numerical study",
-   "journal": "International Journal of Thermal Sciences",
-   "authors": "Abdullah DAĞDEVİREN, Emrehan GÜRSOY, Mehmet GÜRDAL, Engin GEDİK, Kamil ARSLAN",
-   "dept_authors": [
-    "Abdullah DAĞDEVİREN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ0mEJG_29/turbulent-thermal-magneto-convection-in-a-teardrop-shaped-dimpled-tube-an-experimental-and-numerical-study"
-  },
-  {
-   "title": "Exploring the effect of ultrasonic vibrations on the thermohydraulic performance in a minichannel heat sink: Numerical analysis of experimental results",
-   "journal": "Energy Conversion and Management",
-   "authors": "Abdulmajeed ALENEZİ, Emrehan GÜRSOY, Alper ERGÜN, Patrick PHELAN, Engin GEDİK",
-   "dept_authors": [
-    "Alper ERGÜN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4sCJ4_18/exploring-the-effect-of-ultrasonic-vibrations-on-the-thermohydraulic-performance-in-a-minichannel-heat-sink-numerical-analysis-of-experimental-results"
   }
  ]
 }
