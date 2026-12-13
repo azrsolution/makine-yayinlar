@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:59:38+00:00",
+ "updated": "2026-12-13T16:09:03+00:00",
  "source": "https://unis.karabuk.edu.tr/birim/calismalar/makine-muhendisligi/id=2_Cp8uEJO_74",
  "unit": "Makine Mühendisliği",
  "years": [
@@ -25,20 +25,20 @@
   31,
   35,
   29,
-  52,
+  51,
   38,
   52,
   53,
-  71,
+  72,
   83,
-  93,
-  121,
+  92,
+  120,
   160,
   175,
   192,
   197,
   236,
-  209
+  210
  ],
  "bildiri": [
   13,
@@ -47,7 +47,7 @@
   32,
   57,
   74,
-  129,
+  128,
   193,
   132,
   132,
@@ -63,20 +63,20 @@
   47,
   71,
   60,
-  85,
+  84,
   98,
   134,
-  187,
-  272,
+  186,
+  273,
   224,
-  235,
-  148,
+  236,
+  147,
   249,
   244,
-  308,
-  315,
+  310,
+  317,
   444,
-  284
+  286
  ],
  "endeks": {
   "SCI-E": [
@@ -109,7 +109,7 @@
    7,
    8,
    17,
-   10,
+   9,
    16,
    11,
    23,
@@ -144,9 +144,9 @@
    4,
    4,
    4,
-   9,
    10,
-   7,
+   10,
+   6,
    1,
    8,
    8,
@@ -178,7 +178,7 @@
    18,
    15,
    12,
-   17,
+   16,
    14,
    15,
    19,
@@ -191,14 +191,212 @@
    29,
    22,
    20,
-   18
+   19
   ]
  },
  "totals": {
-  "yayin": 3537,
-  "makale": 1827
+  "yayin": 3541,
+  "makale": 1826
  },
  "featured": [
+  {
+   "title": "Behavior of Thermal Vibration for Piezoelectric Smart Sandwich Nanoplates With Anti‐Tetra‐Chiral Auxetic Metamaterial Core",
+   "journal": "ZAMM - Journal of Applied Mathematics and Mechanics / Zeitschrift für Angewandte Mathematik und Mechanik",
+   "authors": "Mehmet TAYYİP ÖZDEMİR, Muhammed SALİH GÜL, Turan DAŞ, İsmail ESEN",
+   "dept_authors": [
+    "Mehmet TAYYİP ÖZDEMİR"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJarCZG_82/behavior-of-thermal-vibration-for-piezoelectric-smart-sandwich-nanoplates-with-antitetrachiral-auxetic-metamaterial-core"
+  },
+  {
+   "title": "Effect of the tetra-chiral auxetic cell and layer geometries on the thermomechanical vibration response of magneto-electro-elastic smart sandwich nanoplates",
+   "journal": "Applied Mathematics and Mechanics English Edition",
+   "authors": "Turan DAŞ, Mehmet TAYYİP ÖZDEMİR, Muhammed SALİH GÜL, İsmail ESEN",
+   "dept_authors": [
+    "Muhammed SALİH GÜL"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3WmC30_82/effect-of-the-tetra-chiral-auxetic-cell-and-layer-geometries-on-the-thermomechanical-vibration-response-of-magneto-electro-elastic-smart-sandwich-nanoplates"
+  },
+  {
+   "title": "Thermomechanical vibration behavior of novel embedded doubly curved sandwich plates with a metal foam core and hybrid metal/ceramic face layers",
+   "journal": "Acta Mechanica",
+   "authors": "Selman KAHRAMAN, Yusuf BAHÇACI, İsmail ESEN",
+   "dept_authors": [
+    "Selman KAHRAMAN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJOvCpS_2/thermomechanical-vibration-behavior-of-novel-embedded-doubly-curved-sandwich-plates-with-a-metal-foam-core-and-hybrid-metalceramic-face-layers"
+  },
+  {
+   "title": "Thermo-mechanical buckling characteristics of TPMS core sandwich plates incorporating hybrid foam face layers on viscoelastic foundations",
+   "journal": "Acta Mechanica",
+   "authors": "Selman KAHRAMAN, Yusuf BAHÇACI, İsmail ESEN",
+   "dept_authors": [
+    "İsmail ESEN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3KsCZ8_23/thermo-mechanical-buckling-characteristics-of-tpms-core-sandwich-plates-incorporating-hybrid-foam-face-layers-on-viscoelastic-foundations"
+  },
+  {
+   "title": "Temperature-dependent mechanical behavior of 81Cu-10Al-5Ni-4Fe shape memory alloy: a molecular dynamics study",
+   "journal": "Modelling and Simulation in Materials Science and Engineering",
+   "authors": "Bahadır FURKAN KINACI, Eyyüp TAŞKAYA, İsmail ESEN",
+   "dept_authors": [
+    "Bahadır FURKAN KINACI"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0nCpCr_59/temperature-dependent-mechanical-behavior-of-81cu-10al-5ni-4fe-shape-memory-alloy-a-molecular-dynamics-study"
+  },
+  {
+   "title": "Thermomechanical wave propagation analysis of sandwich triply-periodic-minimal-surface-structures with magneto-electro-elastic nanocomposite surface layers",
+   "journal": "International Journal of Mechanics and Materials in Design",
+   "authors": "Kerim GÖKHAN AKTAŞ, Fatih PEHLİVAN, İsmail ESEN",
+   "dept_authors": [
+    "Fatih PEHLİVAN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E38qCJC_97/thermomechanical-wave-propagation-analysis-of-sandwich-triply-periodic-minimal-surface-structures-with-magneto-electro-elastic-nanocomposite-surface-layers"
+  },
+  {
+   "title": "Design-dependent mechanical performance of additively manufactured hybrid hierarchical TPMS-based auxetic polymer structures",
+   "journal": "Materialpruefung Materials Testing",
+   "authors": "Fatih HUZEYFE ÖZTÜRK, Kerim GÖKHAN AKTAŞ, Muhammet MEVLÜT KARACA, Abdurrahim TEMİZ, Fatih PEHLİVAN",
+   "dept_authors": [
+    "Fatih HUZEYFE ÖZTÜRK"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZCrDJ0_29/design-dependent-mechanical-performance-of-additively-manufactured-hybrid-hierarchical-tpms-based-auxetic-polymer-structures"
+  },
+  {
+   "title": "Eco-friendly epoxy-based coatings reinforced with graphene nanoplatelets and cellulose nanocrystals for enhanced corrosion protection of 2024 aluminium alloy",
+   "journal": "Journal of the Indian Chemical Society",
+   "authors": "Mohammed H. ALDULAİMİ, Khaled M. N. CHAHROUR",
+   "dept_authors": [
+    "Khaled M. N. CHAHROUR"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3anEJa_67/eco-friendly-epoxy-based-coatings-reinforced-with-graphene-nanoplatelets-and-cellulose-nanocrystals-for-enhanced-corrosion-protection-of-2024-aluminium-alloy"
+  },
+  {
+   "title": "Enhancing Electrochemical Corrosion Resistance of Epoxy Coatings on Magnesium Alloy in Saline Solution via Integration of ZnO Nanoparticles and Graphene Oxide Nanosheets",
+   "journal": "Journal of Materials Engineering and Performance",
+   "authors": "Khaled A. JİLO, Khaled M. N. CHAHROUR, Hayrettin AHLATCI, Ahmed Abdel NAZEER",
+   "dept_authors": [
+    "Hayrettin AHLATCI"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZKrD3K_41/enhancing-electrochemical-corrosion-resistance-of-epoxy-coatings-on-magnesium-alloy-in-saline-solution-via-integration-of-zno-nanoparticles-and-graphene-oxide-nanosheets"
+  },
+  {
+   "title": "Mechanical properties, dimensional stability, and corrosion behaviour of a low-alloyed Zn-0.22Mn-0.11Cu alloy for biodegradable implant applications",
+   "journal": "CANADIAN METALLURGICAL QUARTERLY",
+   "authors": "İsmail HAKKI KARA, Metin ZEYVELİ",
+   "dept_authors": [
+    "İsmail HAKKI KARA"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3KmC38_78/mechanical-properties-dimensional-stability-and-corrosion-behaviour-of-a-low-alloyed-zn-022mn-011cu-alloy-for-biodegradable-implant-applications"
+  },
+  {
+   "title": "Investigation of the Influence of Machining Parameters on Surface Roughness in Turning Operations and Machine Learning Application",
+   "journal": "Tehnicki Vjesnik",
+   "authors": "Metin ZEYVELİ, Murat AYDIN",
+   "dept_authors": [
+    "Metin ZEYVELİ"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZKrCpG_97/investigation-of-the-influence-of-machining-parameters-on-surface-roughness-in-turning-operations-and-machine-learning-application"
+  },
+  {
+   "title": "Electrochemical Characterization of 316L Stainless Steel Electrodes for Alkaline Water Electrolysis in Renewable Energy Applications",
+   "journal": "Russian Journal of Electrochemistry",
+   "authors": "Shokhrukhbek BAKHRAMOV, Yakup DAŞDEMİRLİ, Mustafa YAŞAR",
+   "dept_authors": [
+    "Mustafa YAŞAR"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3GmCpG_50/electrochemical-characterization-of-316l-stainless-steel-electrodes-for-alkaline-water-electrolysis-in-renewable-energy-applications"
+  },
+  {
+   "title": "An investigation on bending fatigue in a corrosive environment of dual-phase 1000 sheet steel RSW joints and damage model via experiment and numeric analysis",
+   "journal": "Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering",
+   "authors": "Mustafa GÖKTAŞ, Bilge DEMİR, Muhammed ELİTAŞ",
+   "dept_authors": [
+    "Bilge DEMİR"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_Dp0rEJS_68/an-investigation-on-bending-fatigue-in-a-corrosive-environment-of-dual-phase-1000-sheet-steel-rsw-joints-and-damage-model-via-experiment-and-numeric-analysis"
+  },
+  {
+   "title": "Synergistic Effects of Nitriding and Boriding on Tribo-Mechanical Performance of Powder Metallurgy and Cast D2 Tool Steels",
+   "journal": "JOURNAL OF MATERIALS ENGINEERING AND PERFORMANCE",
+   "authors": "Volkan KARAKURT, Bilge DEMİR, Rukiye TEKİN ÜNVER, Hayrettin AHLATCI",
+   "dept_authors": [
+    "Rukiye TEKİN ÜNVER"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ8mDJ8_21/synergistic-effects-of-nitriding-and-boriding-on-tribo-mechanical-performance-of-powder-metallurgy-and-cast-d2-tool-steels"
+  },
+  {
+   "title": "Pinus sylvestris Essential Oil-Loaded Gelatin–Chitosan–Snail Slime Nanofibrous Mats for Active Food Packaging Applications",
+   "journal": "Polymers",
+   "authors": "Ghizlane AKHOUY, Salıh BIRHANU AHMED, Cemhan DOGAN, Mehmet Durmus CALİSİR, Manal ZEFZOUFİ, Faissal AZİZ, Nagham ELBERİSHY, Yasin AKGÜL, Islam SHYHA",
+   "dept_authors": [
+    "Yasin AKGÜL"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3OqEJO_34/pinus-sylvestris-essential-oil-loaded-gelatinchitosansnail-slime-nanofibrous-mats-for-active-food-packaging-applications"
+  },
+  {
+   "title": "Kombucha-Derived Bacterial Cellulose Nanowhisker-Reinforced Electroblown Gelatin/PVA Nanofibrous Mats as Candidate Materials for Sustainable Food Packaging",
+   "journal": "Polymers",
+   "authors": "Salıh BIRHANU AHMED, Andinet Kumella ETİCHA, Harun ÇUĞ, Nurcan DOĞAN, Cemhan DOĞAN, Sedef ŞİŞMANOĞLU, Nagham ELBERİSHY, Yasin AKGÜL, Islam SHYHA",
+   "dept_authors": [
+    "Sedef ŞİŞMANOĞLU"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3KoEJS_32/kombucha-derived-bacterial-cellulose-nanowhisker-reinforced-electroblown-gelatinpva-nanofibrous-mats-as-candidate-materials-for-sustainable-food-packaging"
+  },
+  {
+   "title": "3D Wave Dispersion Analysis of Sandwich Plates With GPRL-Reinforced FGM Face Layers Containing Anti-Tetrachiral Auxetic Metamaterials",
+   "journal": "ZAMM Zeitschrift Fur Angewandte Mathematik Und Mechanik",
+   "authors": "Engin YILDIRIM",
+   "dept_authors": [
+    "Engin YILDIRIM"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ0pDZ8_17/3d-wave-dispersion-analysis-of-sandwich-plates-with-gprl-reinforced-fgm-face-layers-containing-anti-tetrachiral-auxetic-metamaterials"
+  },
+  {
+   "title": "Analysis of freeze-drying behavior and mathematical modeling for dragon fruit (Hylocereus undatus) slices",
+   "journal": "Journal of Thermal Analysis and Calorimetry",
+   "authors": "Yakup DAŞDEMİRLİ, Abdullah DAĞDEVİREN, Bahadır ACAR, Al Matourıdı Mahamat MANSOUR, Özgür İNANÇ",
+   "dept_authors": [
+    "Yakup DAŞDEMİRLİ"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0rCpCs_64/analysis-of-freeze-drying-behavior-and-mathematical-modeling-for-dragon-fruit-hylocereus-undatus-slices"
+  },
   {
    "title": "Evaluating the Roth and Dyspnea severity score for emergency department discharge in exacerbations of chronic obstructive pulmonary disease",
    "journal": "The American Journal of Emergency Medicine",
@@ -220,204 +418,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0nDJ4t_9/enhancement-of-electrical-conductivity-in-graphite-through-chemical-surface-functionalization-a-structural-and-physicochemical-study"
-  },
-  {
-   "title": "Investigation of the Influence of Machining Parameters on Surface Roughness in Turning Operations and Machine Learning Application",
-   "journal": "Tehnicki Vjesnik",
-   "authors": "Metin ZEYVELİ, Murat AYDIN",
-   "dept_authors": [
-    "Metin ZEYVELİ"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZKrCpG_97/investigation-of-the-influence-of-machining-parameters-on-surface-roughness-in-turning-operations-and-machine-learning-application"
-  },
-  {
-   "title": "Enhanced photovoltaic solar harvesting via simultaneous single-axis automated tracking",
-   "journal": "Journal of Thermal Analysis and Calorimetry",
-   "authors": "Berkay SELAMOGLU, Selçuk SELİMLİ, Ertugrul ERDOGDU",
-   "dept_authors": [
-    "Selçuk SELİMLİ"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3GpCJG_15/enhanced-photovoltaic-solar-harvesting-via-simultaneous-single-axis-automated-tracking"
-  },
-  {
-   "title": "Machine Learning-Driven Prediction and Optimization of Mechanical Properties of Selective Laser Melting-Produced Ti-Grade 5 Implants",
-   "journal": "Journal of Materials Engineering and Performance",
-   "authors": "Tolga MERAL, Ahmet FATİH YILMAZ, Mehmet ERDİ KORKMAZ, Mustafa GÜNAY",
-   "dept_authors": [
-    "Ahmet FATİH YILMAZ"
-   ],
-   "year": 2026,
-   "index": "SCI",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZKvDJG_64/machine-learning-driven-prediction-and-optimization-of-mechanical-properties-of-selective-laser-melting-produced-ti-grade-5-implants"
-  },
-  {
-   "title": "Cryogenic Treatment and Cutting Speed Effects on Tool Life in ER7 Train Wheel Machining",
-   "journal": "Journal of Materials Engineering and Performance",
-   "authors": "Semih DOĞAN, Abdullah UĞUR, Hasan GÖKKAYA, Ali Riza MOTORCU, Gökhan SUR",
-   "dept_authors": [
-    "Gökhan SUR"
-   ],
-   "year": 2026,
-   "index": "SCI",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZOuDZ0_60/cryogenic-treatment-and-cutting-speed-effects-on-tool-life-in-er7-train-wheel-machining"
-  },
-  {
-   "title": "Exploring the effect of ultrasonic vibrations on the thermohydraulic performance in a minichannel heat sink: Numerical analysis of experimental results",
-   "journal": "Energy Conversion and Management",
-   "authors": "Abdulmajeed ALENEZİ, Emrehan GÜRSOY, Alper ERGÜN, Patrick PHELAN, Engin GEDİK",
-   "dept_authors": [
-    "Alper ERGÜN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4sCJ4_18/exploring-the-effect-of-ultrasonic-vibrations-on-the-thermohydraulic-performance-in-a-minichannel-heat-sink-numerical-analysis-of-experimental-results"
-  },
-  {
-   "title": "Impact of Zirconium Content on Phase Structure and Corrosion Properties of NiTi-Based Shape Memory Alloys",
-   "journal": "Journal of Materials Engineering and Performance",
-   "authors": "Badegül TUNÇAY, Harun ÇUĞ, Tansel TUNÇAY, Katarzyna CESARZ-ANDRACZKE, Dursun ÖZYÜREK",
-   "dept_authors": [
-    "Harun ÇUĞ"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4sCZK_57/impact-of-zirconium-content-on-phase-structure-and-corrosion-properties-of-niti-based-shape-memory-alloys"
-  },
-  {
-   "title": "Thermomechanical vibration behavior of novel embedded doubly curved sandwich plates with a metal foam core and hybrid metal/ceramic face layers",
-   "journal": "Acta Mechanica",
-   "authors": "Selman KAHRAMAN, Yusuf BAHÇACI, İsmail ESEN",
-   "dept_authors": [
-    "Selman KAHRAMAN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJOvCpS_2/thermomechanical-vibration-behavior-of-novel-embedded-doubly-curved-sandwich-plates-with-a-metal-foam-core-and-hybrid-metalceramic-face-layers"
-  },
-  {
-   "title": "Magnesium Hydroxide Nano Additives in 3rd Generation Biodiesel for Cleaner, More Efficient Engine Operation",
-   "journal": "Energy",
-   "authors": "Arif SAVAŞ, Samet USLU, Rahman ÇALHAN, Ahmet CANAN, Ramazan ŞENER",
-   "dept_authors": [
-    "Rahman ÇALHAN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0qD3Cu_5/magnesium-hydroxide-nano-additives-in-3rd-generation-biodiesel-for-cleaner-more-efficient-engine-operation"
-  },
-  {
-   "title": "Impact of magnetic field on sandwich nanoplates with FGM face layers and auxetic core layer thermal buckling",
-   "journal": "Journal of Thermal Stresses",
-   "authors": "Sena KABAVE KILINÇARSLAN, Muhammed SALİH GÜL, İsmail ESEN",
-   "dept_authors": [
-    "Muhammed SALİH GÜL"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_Dp4qCp8_80/impact-of-magnetic-field-on-sandwich-nanoplates-with-fgm-face-layers-and-auxetic-core-layer-thermal-buckling"
-  },
-  {
-   "title": "Systematic reduction of size deviations between injected and designed products and effects of process parameters on warpage",
-   "journal": "Proceedings of the Institution of Mechanical Engineers Part L Journal of Materials Design and Applications",
-   "authors": "Hakan MADEN, Cevdet GÖLOĞLU",
-   "dept_authors": [
-    "Cevdet GÖLOĞLU"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ4vDZC_38/systematic-reduction-of-size-deviations-between-injected-and-designed-products-and-effects-of-process-parameters-on-warpage"
-  },
-  {
-   "title": "Temperature and grain boundary dependent tensile behavior of 90Mg-5Zn-5Al alloy: a molecular dynamics study",
-   "journal": "MULTIDISCIPLINE MODELING IN MATERIALS AND STRUCTURES",
-   "authors": "Eyyüp TAŞKAYA, Harun ÇUĞ, Bahadır FURKAN KINACI, İsmail ESEN, Mehmet AKİF ERDEN",
-   "dept_authors": [
-    "Bahadır FURKAN KINACI"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0mDp8p_46/temperature-and-grain-boundary-dependent-tensile-behavior-of-90mg-5zn-5al-alloy-a-molecular-dynamics-study"
-  },
-  {
-   "title": "Thermo-mechanical vibration analysis of GPLs reinforced foam core smart sandwich nanosensor/actuator plates",
-   "journal": "Mechanics Based Design of Structures and Machines",
-   "authors": "Fatih PEHLİVAN",
-   "dept_authors": [
-    "Fatih PEHLİVAN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DJWqEJC_52/thermo-mechanical-vibration-analysis-of-gpls-reinforced-foam-core-smart-sandwich-nanosensoractuator-plates"
-  },
-  {
-   "title": "Numerical and Experimental Investigation of Failure Mechanisms in Additively Manufactured Multimaterial Triply Periodic Minimal Surface Polymer Cellular Materials",
-   "journal": "Advanced Engineering Materials",
-   "authors": "Fatih HUZEYFE ÖZTÜRK, Abdurrahim TEMİZ, Fatih PEHLİVAN",
-   "dept_authors": [
-    "Fatih HUZEYFE ÖZTÜRK"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ8rDpO_87/numerical-and-experimental-investigation-of-failure-mechanisms-in-additively-manufactured-multimaterial-triply-periodic-minimal-surface-polymer-cellular-materials"
-  },
-  {
-   "title": "Analysis of Wave Propagation in Sandwich Nanoplates With Different TPMS Core Layers and Porous Surface Layers",
-   "journal": "ZAMM Zeitschrift Fur Angewandte Mathematik Und Mechanik",
-   "authors": "Fatih PEHLİVAN, Kerim GÖKHAN AKTAŞ, İsmail ESEN",
-   "dept_authors": [
-    "İsmail ESEN"
-   ],
-   "year": 2026,
-   "index": "SCI",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJWqCpa_19/analysis-of-wave-propagation-in-sandwich-nanoplates-with-different-tpms-core-layers-and-porous-surface-layers"
-  },
-  {
-   "title": "Design and performance evaluation of a carbon capture unit for a combined cycle power plant",
-   "journal": "Isi Bilimi Ve Teknigi Dergisi Journal of Thermal Science and Technology",
-   "authors": "Aseel Husseın ALWAN, Ali CAN",
-   "dept_authors": [
-    "Ali CAN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E34pCJG_96/design-and-performance-evaluation-of-a-carbon-capture-unit-for-a-combined-cycle-power-plant"
-  },
-  {
-   "title": "Integrated data-driven and fuzzy logic-based failure mode and effects analysis (FMEA) for biodiesel risk quantification in maritime systems",
-   "journal": "Process Safety and Environmental Protection",
-   "authors": "Bulut Ozan CEYLAN, Samet USLU, Arif SAVAŞ",
-   "dept_authors": [
-    "Samet USLU"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4mCJO_39/integrated-data-driven-and-fuzzy-logic-based-failure-mode-and-effects-analysis-fmea-for-biodiesel-risk-quantification-in-maritime-systems"
-  },
-  {
-   "title": "Green fuel innovation for renewable energy: Engine response optimization of BaTiO3-Modified Spirulina microalgae biodiesel (3rd generation) –diesel blends with RSM",
-   "journal": "Renewable Energy",
-   "authors": "Ahmet CANAN, Rahman ÇALHAN, Samet USLU",
-   "dept_authors": [
-    "Ahmet CANAN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZGtE3W_52/green-fuel-innovation-for-renewable-energy-engine-response-optimization-of-batio3-modified-spirulina-microalgae-biodiesel-3rd-generation-diesel-blends-with-rsm"
-  },
-  {
-   "title": "The effect of PWHT on the mechanical properties of HHA 500 armor steel welds",
-   "journal": "Proceedings of the Institution of Mechanical Engineers Part E Journal of Process Mechanical Engineering",
-   "authors": "Hayriye ERTEK EMRE, Serkan KEÇE, Ramazan KAÇAR, Samet NOHUTÇU",
-   "dept_authors": [
-    "Hayriye ERTEK EMRE"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DJKrDpS_94/the-effect-of-pwht-on-the-mechanical-properties-of-hha-500-armor-steel-welds"
   }
  ]
 }
