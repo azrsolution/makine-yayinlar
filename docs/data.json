@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:47:28+00:00",
+ "updated": "2026-12-16T13:33:31+00:00",
  "source": "https://unis.karabuk.edu.tr/birim/calismalar/makine-muhendisligi/id=2_Cp8uEJO_74",
  "unit": "Makine Mühendisliği",
  "years": [
@@ -29,16 +29,16 @@
   39,
   52,
   53,
-  74,
+  73,
   83,
   93,
   120,
   160,
   176,
   192,
-  198,
+  199,
   239,
-  211
+  212
  ],
  "bildiri": [
   14,
@@ -46,37 +46,37 @@
   30,
   32,
   57,
-  72,
-  125,
-  188,
+  73,
   129,
-  126,
+  193,
+  131,
+  131,
   26,
   83,
   55,
   95,
   100,
-  187,
+  189,
   66
  ],
  "toplam": [
-  48,
+  49,
   71,
   60,
   83,
   99,
-  132,
-  183,
-  269,
-  221,
-  229,
+  133,
+  187,
+  274,
+  223,
+  234,
   147,
-  248,
+  249,
   245,
   308,
-  316,
-  445,
-  292
+  317,
+  447,
+  293
  ],
  "endeks": {
   "SCI-E": [
@@ -182,7 +182,7 @@
    15,
    15,
    19,
-   27,
+   26,
    28,
    20,
    16,
@@ -195,10 +195,43 @@
   ]
  },
  "totals": {
-  "yayin": 3528,
-  "makale": 1836
+  "yayin": 3551,
+  "makale": 1837
  },
  "featured": [
+  {
+   "title": "Multi‐Objective RSM Optimization of Emission and Performance Characteristics in a Diesel Engine Fueled With BaTiO3 Nano‐Enhanced Jojoba Biodiesel",
+   "journal": "Energy Science and Engineering",
+   "authors": "Arif SAVAŞ, Ramazan ŞENER, Stefano MAURO, Oğuzhan DER, Samet USLU",
+   "dept_authors": [
+    "Samet USLU"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJGtDZS_71/multiobjective-rsm-optimization-of-emission-and-performance-characteristics-in-a-diesel-engine-fueled-with-batio3-nanoenhanced-jojoba-biodiesel"
+  },
+  {
+   "title": "Influence of Hot Forging-Induced Microstructural Evolution on the Mechanical and Tribological Performance of DIN 1.2316 Martensitic Stainless Tool Steel",
+   "journal": "Tribology International",
+   "authors": "Volkan KARAKURT, Hayrettin AHLATCI, Bilge DEMİR",
+   "dept_authors": [
+    "Bilge DEMİR"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0uD3Ko_11/influence-of-hot-forging-induced-microstructural-evolution-on-the-mechanical-and-tribological-performance-of-din-12316-martensitic-stainless-tool-steel"
+  },
+  {
+   "title": "Magnesium Hydroxide Nano Additives in 3rd Generation Biodiesel for Cleaner, More Efficient Engine Operation",
+   "journal": "Energy",
+   "authors": "Arif SAVAŞ, Samet USLU, Rahman ÇALHAN, Ahmet CANAN, Ramazan ŞENER",
+   "dept_authors": [
+    "Rahman ÇALHAN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0qD3Cu_5/magnesium-hydroxide-nano-additives-in-3rd-generation-biodiesel-for-cleaner-more-efficient-engine-operation"
+  },
   {
    "title": "Finite element method-based prediction and PROMETHEE-GAIA for multiobjective optimisation in SiAlON ceramic milling of Inconel 625 superalloys",
    "journal": "Proceedings of the Institution of Mechanical Engineers Part E Journal of Process Mechanical Engineering",
@@ -266,17 +299,6 @@
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3OqDJ8_10/machinability-assessment-of-forged-slm-and-heat-treated-inconel-718-under-dry-and-mql-conditions-using-machine-learning-models"
   },
   {
-   "title": "Magnesium Hydroxide Nano Additives in 3rd Generation Biodiesel for Cleaner, More Efficient Engine Operation",
-   "journal": "Energy",
-   "authors": "Arif SAVAŞ, Samet USLU, Rahman ÇALHAN, Ahmet CANAN, Ramazan ŞENER",
-   "dept_authors": [
-    "Rahman ÇALHAN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0qD3Cu_5/magnesium-hydroxide-nano-additives-in-3rd-generation-biodiesel-for-cleaner-more-efficient-engine-operation"
-  },
-  {
    "title": "Temperature and grain boundary dependent tensile behavior of 90Mg-5Zn-5Al alloy: a molecular dynamics study",
    "journal": "Multidiscipline Modeling in Materials and Structures",
    "authors": "Eyyüp TAŞKAYA, Harun ÇUĞ, Bahadır FURKAN KINACI, İsmail ESEN, Mehmet AKİF ERDEN",
@@ -297,17 +319,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ8vD3O_15/atomistic-investigation-of-thermomechanical-deformation-behavior-of-400-k-and-500-k-monel-type-alloys-by-molecular-dynamics-simulation"
-  },
-  {
-   "title": "Corrosion and hydrogen evolution behaviour of powder metallurgy Mg-Cu composites in simulated body fluid",
-   "journal": "Journal of Materials Engineering and Performance",
-   "authors": "Rukiye TEKİN ÜNVER, Kenza DJEBARİ, Bilge DEMİR, Hayrettin AHLATCI, Cahit BİLGİ",
-   "dept_authors": [
-    "Bilge DEMİR"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3CoC3K_91/corrosion-and-hydrogen-evolution-behaviour-of-powder-metallurgy-mg-cu-composites-in-simulated-body-fluid"
   },
   {
    "title": "Improving rolling contact fatigue behavior in wheel–rail systems using a slag powder–oil mixture friction modifier",
@@ -354,17 +365,6 @@
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E38qCJC_97/thermomechanical-wave-propagation-analysis-of-sandwich-triply-periodic-minimal-surface-structures-with-magneto-electro-elastic-nanocomposite-surface-layers"
   },
   {
-   "title": "Design and performance evaluation of a carbon capture unit for a combined cycle power plant",
-   "journal": "Isi Bilimi Ve Teknigi Dergisi Journal of Thermal Science and Technology",
-   "authors": "Aseel Husseın ALWAN, Ali CAN",
-   "dept_authors": [
-    "Ali CAN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E34pCJG_96/design-and-performance-evaluation-of-a-carbon-capture-unit-for-a-combined-cycle-power-plant"
-  },
-  {
    "title": "Synergistic effect of GO nanosheets and ZrO2 nanoparticles in epoxy coatings for improved electrochemical corrosion protection of stainless steel in saline solution",
    "journal": "Journal of Coatings Technology and Research",
    "authors": "Khalid ALSHAYBANİ, Khaled M. N. CHAHROUR, Hayrettin AHLATCI, Ahmed Abdel NAZEER",
@@ -374,17 +374,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DpWrDZW_26/synergistic-effect-of-go-nanosheets-and-zro2-nanoparticles-in-epoxy-coatings-for-improved-electrochemical-corrosion-protection-of-stainless-steel-in-saline-solution"
-  },
-  {
-   "title": "Performance, Emission Characteristics, and Multi-Response Optimization of BaTiO3-Enhanced Cottonseed Biodiesel in a Diesel Engine",
-   "journal": "Sustainability Switzerland",
-   "authors": "Arif SAVAŞ, Ramazan ŞENER, Rahman ÇALHAN, Oğuzhan DER, Bulut Ozan CEYLAN, Samet USLU",
-   "dept_authors": [
-    "Samet USLU"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJSuCJK_59/performance-emission-characteristics-and-multi-response-optimization-of-batio3-enhanced-cottonseed-biodiesel-in-a-diesel-engine"
   },
   {
    "title": "Behavior of Thermal Vibration for Piezoelectric Smart Sandwich Nanoplates With Anti‐Tetra‐Chiral Auxetic Metamaterial Core",
@@ -418,6 +407,17 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJOoDZ8_47/ultrahigh-strengthductility-synergy-through-a-storage-capable-defect-architecture-in-equiatomic-vconi"
+  },
+  {
+   "title": "Optimization of performance and emission characteristics of a single cylinder diesel engine fueled with waste XLPE cable pyrolytic oil under varying injection pressures by using response surface methodology (RSM)",
+   "journal": "Applied Thermal Engineering",
+   "authors": "Sedat ŞEN, Mustafa BAHATTİN ÇELİK",
+   "dept_authors": [
+    "Mustafa BAHATTİN ÇELİK"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3KuCJ8_9/optimization-of-performance-and-emission-characteristics-of-a-single-cylinder-diesel-engine-fueled-with-waste-xlpe-cable-pyrolytic-oil-under-varying-injection-pressures-by-using-response-surface-metho"
   }
  ]
 }
