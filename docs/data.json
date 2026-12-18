@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:33:38+00:00",
+ "updated": "2026-12-18T08:25:59+00:00",
  "source": "https://unis.karabuk.edu.tr/birim/calismalar/makine-muhendisligi/id=2_Cp8uEJO_74",
  "unit": "Makine Mühendisliği",
  "years": [
@@ -34,10 +34,10 @@
   93,
   119,
   160,
-  175,
-  193,
+  174,
+  192,
   197,
-  237,
+  238,
   212
  ],
  "bildiri": [
@@ -64,7 +64,7 @@
   71,
   60,
   83,
-  97,
+  96,
   132,
   184,
   269,
@@ -72,9 +72,9 @@
   228,
   144,
   243,
-  242,
-  300,
-  312,
+  241,
+  299,
+  311,
   444,
   293
  ],
@@ -93,7 +93,7 @@
    53,
    34,
    50,
-   44,
+   45,
    49,
    56,
    51
@@ -150,7 +150,7 @@
    1,
    7,
    6,
-   7,
+   6,
    6,
    6,
    3
@@ -195,10 +195,98 @@
   ]
  },
  "totals": {
-  "yayin": 3502,
-  "makale": 1830
+  "yayin": 3498,
+  "makale": 1829
  },
  "featured": [
+  {
+   "title": "Experimental and numerical investigation of joint geometry effects on the mechanical integrity of 3D-printed polymer bonded structures",
+   "journal": "International Journal of Mechanics and Materials in Design",
+   "authors": "Fatih HUZEYFE ÖZTÜRK, Muhammet MEVLÜT KARACA, Ahmet FATİH YILMAZ, Ali KAFALI",
+   "dept_authors": [
+    "Fatih HUZEYFE ÖZTÜRK"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4tC3W_31/experimental-and-numerical-investigation-of-joint-geometry-effects-on-the-mechanical-integrity-of-3d-printed-polymer-bonded-structures"
+  },
+  {
+   "title": "Atomistic Investigation of Thermomechanical Deformation Behavior of 400-K and 500-K Monel-Type Alloys by Molecular Dynamics Simulation",
+   "journal": "Journal of Alloys and Compounds",
+   "authors": "Naimah Abdullahi Jama MUSSİE, Hayrettin AHLATCI, Melik ÇETİN, İsmail ESEN, Volkan KARAKURT, Rukiye TEKİN ÜNVER",
+   "dept_authors": [
+    "Rukiye TEKİN ÜNVER"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ8vD3O_15/atomistic-investigation-of-thermomechanical-deformation-behavior-of-400-k-and-500-k-monel-type-alloys-by-molecular-dynamics-simulation"
+  },
+  {
+   "title": "Temperature and grain boundary dependent tensile behavior of 90Mg-5Zn-5Al alloy: a molecular dynamics study",
+   "journal": "Multidiscipline Modeling in Materials and Structures",
+   "authors": "Eyyüp TAŞKAYA, Harun ÇUĞ, Bahadır FURKAN KINACI, İsmail ESEN, Mehmet AKİF ERDEN",
+   "dept_authors": [
+    "Bahadır FURKAN KINACI"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0mDp8p_46/temperature-and-grain-boundary-dependent-tensile-behavior-of-90mg-5zn-5al-alloy-a-molecular-dynamics-study"
+  },
+  {
+   "title": "Machine learning analysis of a PV/T collector with using hybrid nanofluid as a coolant",
+   "journal": "Journal of Thermal Analysis and Calorimetry",
+   "authors": "Murat AYDIN, Omran ALSHİKHİ, Muhammet KAYFECİ",
+   "dept_authors": [
+    "Murat AYDIN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0pCp8t_52/machine-learning-analysis-of-a-pvt-collector-with-using-hybrid-nanofluid-as-a-coolant"
+  },
+  {
+   "title": "Thermo-mechanical vibration response of biocompatible sandwich nanoplates with a metamaterial hexachiral auxetic structure",
+   "journal": "Mechanics Based Design of Structures and Machines",
+   "authors": "Ömer KARTALTEPE, Ali KAFALI, İsmail ESEN",
+   "dept_authors": [
+    "İsmail ESEN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DJWsCpC_90/thermo-mechanical-vibration-response-of-biocompatible-sandwich-nanoplates-with-a-metamaterial-hexachiral-auxetic-structure"
+  },
+  {
+   "title": "Thermal Buckling and Vibrational Characteristics of Curved Sandwich Nanoplates Featuring Anti‐Trichiral Auxetic Core and Graphene‐Reinforced Foam Surface Layers",
+   "journal": "ZAMM Zeitschrift Fur Angewandte Mathematik Und Mechanik",
+   "authors": "Mustafa BUĞDAY, Ali KAFALI, İsmail ESEN",
+   "dept_authors": [
+    "Ali KAFALI"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3SnDZW_58/thermal-buckling-and-vibrational-characteristics-of-curved-sandwich-nanoplates-featuring-antitrichiral-auxetic-core-and-graphenereinforced-foam-surface-layers"
+  },
+  {
+   "title": "Enhanced photovoltaic solar harvesting via simultaneous single-axis automated tracking",
+   "journal": "Journal of Thermal Analysis and Calorimetry",
+   "authors": "Berkay SELAMOGLU, Selçuk SELİMLİ, Ertugrul ERDOGDU",
+   "dept_authors": [
+    "Selçuk SELİMLİ"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3GpCJG_15/enhanced-photovoltaic-solar-harvesting-via-simultaneous-single-axis-automated-tracking"
+  },
+  {
+   "title": "Effect of the tetra-chiral auxetic cell and layer geometries on the thermomechanical vibration response of magneto-electro-elastic smart sandwich nanoplates",
+   "journal": "Applied Mathematics and Mechanics",
+   "authors": "Turan DAŞ, Mehmet TAYYİP ÖZDEMİR, Muhammed SALİH GÜL, İsmail ESEN",
+   "dept_authors": [
+    "Muhammed SALİH GÜL"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3WmC30_82/effect-of-the-tetra-chiral-auxetic-cell-and-layer-geometries-on-the-thermomechanical-vibration-response-of-magneto-electro-elastic-smart-sandwich-nanoplates"
+  },
   {
    "title": "Investigation of the Mechanical Properties of ABS Plus/PLA Composites Produced by 3D Printing",
    "journal": "Mechanics of Composite Materials",
@@ -209,17 +297,6 @@
    "year": 2026,
    "index": "SCI",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ4mDZC_29/investigation-of-the-mechanical-properties-of-abs-pluspla-composites-produced-by-3d-printing"
-  },
-  {
-   "title": "Design and Mechanical Characterization of Novel Hierarchical Dual-Zone Lattice Structures for Biomimetic Bone Scaffolds",
-   "journal": "Journal of the Mechanical Behavior of Biomedical Materials",
-   "authors": "Abdurrahim TEMİZ, Ahmet SERDAR GÜLDİBİ, Fatih HUZEYFE ÖZTÜRK, İsmail Aykut KARAMANLI",
-   "dept_authors": [
-    "Fatih HUZEYFE ÖZTÜRK"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E34uEJG_3/design-and-mechanical-characterization-of-novel-hierarchical-dual-zone-lattice-structures-for-biomimetic-bone-scaffolds"
   },
   {
    "title": "Multi-response optimization of fiber laser cutting parameters for improved cut quality and energy efficiency in ferritic stainless steel",
@@ -242,17 +319,6 @@
    "year": 2026,
    "index": "SCI",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJOnC3G_21/improving-rolling-contact-fatigue-behavior-in-wheelrail-systems-using-a-slag-powderoil-mixture-friction-modifier"
-  },
-  {
-   "title": "Effect of the tetra-chiral auxetic cell and layer geometries on the thermomechanical vibration response of magneto-electro-elastic smart sandwich nanoplates",
-   "journal": "Applied Mathematics and Mechanics English Edition",
-   "authors": "Turan DAŞ, Mehmet TAYYİP ÖZDEMİR, Muhammed SALİH GÜL, İsmail ESEN",
-   "dept_authors": [
-    "Muhammed SALİH GÜL"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3WmC30_82/effect-of-the-tetra-chiral-auxetic-cell-and-layer-geometries-on-the-thermomechanical-vibration-response-of-magneto-electro-elastic-smart-sandwich-nanoplates"
   },
   {
    "title": "Behavior of Thermal Vibration for Piezoelectric Smart Sandwich Nanoplates With Anti‐Tetra‐Chiral Auxetic Metamaterial Core",
@@ -332,39 +398,6 @@
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0tEJOt_43/finite-element-method-based-prediction-and-promethee-gaia-for-multiobjective-optimisation-in-sialon-ceramic-milling-of-inconel-625-superalloys"
   },
   {
-   "title": "Enhanced photovoltaic solar harvesting via simultaneous single-axis automated tracking",
-   "journal": "Journal of Thermal Analysis and Calorimetry",
-   "authors": "Berkay SELAMOGLU, Selçuk SELİMLİ, Ertugrul ERDOGDU",
-   "dept_authors": [
-    "Selçuk SELİMLİ"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3GpCJG_15/enhanced-photovoltaic-solar-harvesting-via-simultaneous-single-axis-automated-tracking"
-  },
-  {
-   "title": "Thermo-mechanical vibration response of biocompatible sandwich nanoplates with a metamaterial hexachiral auxetic structure",
-   "journal": "Mechanics Based Design of Structures and Machines",
-   "authors": "Ömer KARTALTEPE, Ali KAFALI, İsmail ESEN",
-   "dept_authors": [
-    "İsmail ESEN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DJWsCpC_90/thermo-mechanical-vibration-response-of-biocompatible-sandwich-nanoplates-with-a-metamaterial-hexachiral-auxetic-structure"
-  },
-  {
-   "title": "Thermal Buckling and Vibrational Characteristics of Curved Sandwich Nanoplates Featuring Anti‐Trichiral Auxetic Core and Graphene‐Reinforced Foam Surface Layers",
-   "journal": "ZAMM Zeitschrift Fur Angewandte Mathematik Und Mechanik",
-   "authors": "Mustafa BUĞDAY, Ali KAFALI, İsmail ESEN",
-   "dept_authors": [
-    "Ali KAFALI"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3SnDZW_58/thermal-buckling-and-vibrational-characteristics-of-curved-sandwich-nanoplates-featuring-antitrichiral-auxetic-core-and-graphenereinforced-foam-surface-layers"
-  },
-  {
    "title": "Machinability Assessment of Forged, SLM and Heat-Treated Inconel 718 Under Dry and MQL Conditions Using Machine Learning Models",
    "journal": "Lubricants",
    "authors": "Fulya CEMALOĞLU, Barış ÖZLÜ, Halil DEMİR, Fuat KARA",
@@ -376,28 +409,6 @@
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3OqDJ8_10/machinability-assessment-of-forged-slm-and-heat-treated-inconel-718-under-dry-and-mql-conditions-using-machine-learning-models"
   },
   {
-   "title": "Temperature and grain boundary dependent tensile behavior of 90Mg-5Zn-5Al alloy: a molecular dynamics study",
-   "journal": "Multidiscipline Modeling in Materials and Structures",
-   "authors": "Eyyüp TAŞKAYA, Harun ÇUĞ, Bahadır FURKAN KINACI, İsmail ESEN, Mehmet AKİF ERDEN",
-   "dept_authors": [
-    "Bahadır FURKAN KINACI"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0mDp8p_46/temperature-and-grain-boundary-dependent-tensile-behavior-of-90mg-5zn-5al-alloy-a-molecular-dynamics-study"
-  },
-  {
-   "title": "Atomistic Investigation of Thermomechanical Deformation Behavior of 400-K and 500-K Monel-Type Alloys by Molecular Dynamics Simulation",
-   "journal": "JOURNAL OF ALLOYS AND COMPOUNDS",
-   "authors": "Naimah Abdullahi Jama MUSSİE, Hayrettin AHLATCI, Melik ÇETİN, İsmail ESEN, Volkan KARAKURT, Rukiye TEKİN ÜNVER",
-   "dept_authors": [
-    "Rukiye TEKİN ÜNVER"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ8vD3O_15/atomistic-investigation-of-thermomechanical-deformation-behavior-of-400-k-and-500-k-monel-type-alloys-by-molecular-dynamics-simulation"
-  },
-  {
    "title": "Kombucha-Derived Bacterial Cellulose Nanowhisker-Reinforced Electroblown Gelatin/PVA Nanofibrous Mats as Candidate Materials for Sustainable Food Packaging",
    "journal": "Polymers",
    "authors": "Salıh BIRHANU AHMED, Andinet Kumella ETİCHA, Harun ÇUĞ, Nurcan DOĞAN, Cemhan DOĞAN, Sedef ŞİŞMANOĞLU, Nagham ELBERİSHY, Yasin AKGÜL, Islam SHYHA",
@@ -407,17 +418,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3KoEJS_32/kombucha-derived-bacterial-cellulose-nanowhisker-reinforced-electroblown-gelatinpva-nanofibrous-mats-as-candidate-materials-for-sustainable-food-packaging"
-  },
-  {
-   "title": "Thermomechanical wave propagation analysis of sandwich triply-periodic-minimal-surface-structures with magneto-electro-elastic nanocomposite surface layers",
-   "journal": "International Journal of Mechanics and Materials in Design",
-   "authors": "Kerim GÖKHAN AKTAŞ, Fatih PEHLİVAN, İsmail ESEN",
-   "dept_authors": [
-    "Fatih PEHLİVAN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E38qCJC_97/thermomechanical-wave-propagation-analysis-of-sandwich-triply-periodic-minimal-surface-structures-with-magneto-electro-elastic-nanocomposite-surface-layers"
   }
  ]
 }
