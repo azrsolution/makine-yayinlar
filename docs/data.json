@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:25:59+00:00",
+ "updated": "2026-12-19T08:01:25+00:00",
  "source": "https://unis.karabuk.edu.tr/birim/calismalar/makine-muhendisligi/id=2_Cp8uEJO_74",
  "unit": "Makine Mühendisliği",
  "years": [
@@ -25,58 +25,58 @@
   32,
   35,
   29,
-  50,
+  48,
   39,
   52,
-  53,
-  71,
+  52,
+  73,
   83,
-  93,
-  119,
+  92,
+  120,
   160,
-  174,
+  177,
   192,
-  197,
-  238,
-  212
+  198,
+  239,
+  211
  ],
  "bildiri": [
   14,
   34,
   30,
   32,
+  57,
+  73,
+  129,
+  193,
+  131,
+  131,
+  26,
+  83,
   55,
-  72,
-  126,
-  190,
-  127,
-  125,
-  24,
-  78,
-  53,
-  86,
-  96,
-  187,
+  95,
+  100,
+  189,
   66
  ],
  "toplam": [
   49,
   71,
   60,
-  83,
-  96,
-  132,
-  184,
-  269,
-  219,
-  228,
-  144,
-  243,
-  241,
-  299,
-  311,
-  444,
-  293
+  81,
+  98,
+  133,
+  186,
+  274,
+  223,
+  235,
+  147,
+  248,
+  245,
+  313,
+  315,
+  446,
+  292
  ],
  "endeks": {
   "SCI-E": [
@@ -90,11 +90,11 @@
    23,
    21,
    40,
-   53,
+   54,
    34,
-   50,
-   45,
    49,
+   45,
+   50,
    56,
    51
   ],
@@ -102,18 +102,18 @@
    3,
    4,
    2,
-   6,
+   4,
    7,
    6,
-   9,
+   8,
    7,
    8,
-   18,
+   17,
    9,
    11,
    6,
    11,
-   10,
+   9,
    11,
    25
   ],
@@ -144,12 +144,12 @@
    4,
    4,
    4,
-   9,
+   11,
    10,
    6,
    1,
    7,
-   6,
+   7,
    6,
    6,
    6,
@@ -185,7 +185,7 @@
    26,
    28,
    20,
-   16,
+   15,
    16,
    18,
    11,
@@ -195,20 +195,53 @@
   ]
  },
  "totals": {
-  "yayin": 3498,
-  "makale": 1829
+  "yayin": 3548,
+  "makale": 1832
  },
  "featured": [
   {
-   "title": "Experimental and numerical investigation of joint geometry effects on the mechanical integrity of 3D-printed polymer bonded structures",
-   "journal": "International Journal of Mechanics and Materials in Design",
-   "authors": "Fatih HUZEYFE ÖZTÜRK, Muhammet MEVLÜT KARACA, Ahmet FATİH YILMAZ, Ali KAFALI",
+   "title": "Experimental and statistical analysis of the effect of reinforcement element Ni(K)Gr on the wear of Al/B4C/Ni(K)Gr metal matrix composite materials",
+   "journal": "Journal of Composite Materials",
+   "authors": "Engin NAS, Hasan GÖKKAYA",
+   "dept_authors": [
+    "Hasan GÖKKAYA"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3WpE3C_6/experimental-and-statistical-analysis-of-the-effect-of-reinforcement-element-nikgr-on-the-wear-of-alb4cnikgr-metal-matrix-composite-materials"
+  },
+  {
+   "title": "Machine learning analysis of a PV/T collector with using hybrid nanofluid as a coolant",
+   "journal": "Journal of Thermal Analysis and Calorimetry",
+   "authors": "Murat AYDIN, Omran ALSHİKHİ, Muhammet KAYFECİ",
+   "dept_authors": [
+    "Murat AYDIN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0pCp8t_52/machine-learning-analysis-of-a-pvt-collector-with-using-hybrid-nanofluid-as-a-coolant"
+  },
+  {
+   "title": "Experimental investigation of interfacial behavior of multi-material additively manufactured structures",
+   "journal": "Journal of Adhesion Science and Technology",
+   "authors": "Reyhan Deniz CAN, Fatih HUZEYFE ÖZTÜRK",
    "dept_authors": [
     "Fatih HUZEYFE ÖZTÜRK"
    ],
    "year": 2026,
    "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4tC3W_31/experimental-and-numerical-investigation-of-joint-geometry-effects-on-the-mechanical-integrity-of-3d-printed-polymer-bonded-structures"
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3OrC3a_28/experimental-investigation-of-interfacial-behavior-of-multi-material-additively-manufactured-structures"
+  },
+  {
+   "title": "Multi-response optimization of fiber laser cutting parameters for improved cut quality and energy efficiency in ferritic stainless steel",
+   "journal": "Engineering Science and Technology an International Journal",
+   "authors": "Mustafa GÜNAY, Hakan YURTKURAN, Mehmet ERDİ KORKMAZ",
+   "dept_authors": [
+    "Mustafa GÜNAY"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E34oC3W_88/multi-response-optimization-of-fiber-laser-cutting-parameters-for-improved-cut-quality-and-energy-efficiency-in-ferritic-stainless-steel"
   },
   {
    "title": "Atomistic Investigation of Thermomechanical Deformation Behavior of 400-K and 500-K Monel-Type Alloys by Molecular Dynamics Simulation",
@@ -231,17 +264,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0mDp8p_46/temperature-and-grain-boundary-dependent-tensile-behavior-of-90mg-5zn-5al-alloy-a-molecular-dynamics-study"
-  },
-  {
-   "title": "Machine learning analysis of a PV/T collector with using hybrid nanofluid as a coolant",
-   "journal": "Journal of Thermal Analysis and Calorimetry",
-   "authors": "Murat AYDIN, Omran ALSHİKHİ, Muhammet KAYFECİ",
-   "dept_authors": [
-    "Murat AYDIN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0pCp8t_52/machine-learning-analysis-of-a-pvt-collector-with-using-hybrid-nanofluid-as-a-coolant"
   },
   {
    "title": "Thermo-mechanical vibration response of biocompatible sandwich nanoplates with a metamaterial hexachiral auxetic structure",
@@ -297,17 +319,6 @@
    "year": 2026,
    "index": "SCI",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ4mDZC_29/investigation-of-the-mechanical-properties-of-abs-pluspla-composites-produced-by-3d-printing"
-  },
-  {
-   "title": "Multi-response optimization of fiber laser cutting parameters for improved cut quality and energy efficiency in ferritic stainless steel",
-   "journal": "Engineering Science and Technology an International Journal",
-   "authors": "Mustafa GÜNAY, Hakan YURTKURAN, Mehmet ERDİ KORKMAZ",
-   "dept_authors": [
-    "Mustafa GÜNAY"
-   ],
-   "year": 2026,
-   "index": "SCI",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E34oC3W_88/multi-response-optimization-of-fiber-laser-cutting-parameters-for-improved-cut-quality-and-energy-efficiency-in-ferritic-stainless-steel"
   },
   {
    "title": "Improving rolling contact fatigue behavior in wheel–rail systems using a slag powder–oil mixture friction modifier",
@@ -385,17 +396,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0qD3Cu_5/magnesium-hydroxide-nano-additives-in-3rd-generation-biodiesel-for-cleaner-more-efficient-engine-operation"
-  },
-  {
-   "title": "Finite element method-based prediction and PROMETHEE-GAIA for multiobjective optimisation in SiAlON ceramic milling of Inconel 625 superalloys",
-   "journal": "Proceedings of the Institution of Mechanical Engineers Part E Journal of Process Mechanical Engineering",
-   "authors": "Sedat GÜVEN, Hasan GÖKKAYA, Ali Rıza MOTORCU, Gökhan SUR",
-   "dept_authors": [
-    "Hasan GÖKKAYA"
-   ],
-   "year": 2026,
-   "index": "SCI",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0tEJOt_43/finite-element-method-based-prediction-and-promethee-gaia-for-multiobjective-optimisation-in-sialon-ceramic-milling-of-inconel-625-superalloys"
   },
   {
    "title": "Machinability Assessment of Forged, SLM and Heat-Treated Inconel 718 Under Dry and MQL Conditions Using Machine Learning Models",
