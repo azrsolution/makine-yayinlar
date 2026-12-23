@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:05:26+00:00",
+ "updated": "2026-12-23T08:53:23+00:00",
  "source": "https://unis.karabuk.edu.tr/birim/calismalar/makine-muhendisligi/id=2_Cp8uEJO_74",
  "unit": "Makine Mühendisliği",
  "years": [
@@ -23,13 +23,13 @@
  ],
  "makale": [
   31,
-  35,
+  33,
   29,
   45,
   40,
   50,
   52,
-  73,
+  72,
   83,
   92,
   120,
@@ -37,51 +37,51 @@
   178,
   192,
   199,
-  238,
-  214
+  237,
+  211
  ],
  "bildiri": [
   14,
   34,
   30,
-  32,
-  57,
-  73,
-  129,
-  193,
-  131,
-  131,
-  26,
-  83,
+  27,
+  53,
+  72,
+  126,
+  188,
+  122,
+  126,
+  25,
+  82,
   55,
   95,
-  100,
+  99,
   189,
   73
  ],
  "toplam": [
   48,
-  71,
+  69,
   60,
-  78,
-  99,
-  131,
-  186,
-  274,
-  223,
-  234,
-  147,
-  248,
+  73,
+  95,
+  130,
+  183,
+  268,
+  214,
+  231,
+  146,
+  247,
   246,
-  309,
-  316,
-  446,
-  301
+  311,
+  315,
+  445,
+  298
  ],
  "endeks": {
   "SCI-E": [
    6,
-   11,
+   10,
    11,
    21,
    11,
@@ -95,8 +95,8 @@
    49,
    45,
    50,
-   56,
-   51
+   57,
+   52
   ],
   "SCI / SSCI": [
    3,
@@ -114,7 +114,7 @@
    6,
    11,
    9,
-   11,
+   10,
    24
   ],
   "ESCI": [
@@ -153,7 +153,7 @@
    6,
    6,
    6,
-   4
+   3
   ],
   "TR Dizin": [
    2,
@@ -163,7 +163,7 @@
    3,
    3,
    4,
-   4,
+   3,
    8,
    5,
    8,
@@ -176,7 +176,7 @@
   ],
   "Diğer": [
    18,
-   15,
+   14,
    12,
    14,
    15,
@@ -195,10 +195,43 @@
   ]
  },
  "totals": {
-  "yayin": 3550,
-  "makale": 1831
+  "yayin": 3511,
+  "makale": 1824
  },
  "featured": [
+  {
+   "title": "Impact of Zirconium Content on Phase Structure and Corrosion Properties of NiTi-Based Shape Memory Alloys",
+   "journal": "Journal of Materials Engineering and Performance",
+   "authors": "Badegül TUNÇAY, Harun ÇUĞ, Tansel TUNÇAY, Katarzyna CESARZ-ANDRACZKE, Dursun ÖZYÜREK",
+   "dept_authors": [
+    "Harun ÇUĞ"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4sCZK_57/impact-of-zirconium-content-on-phase-structure-and-corrosion-properties-of-niti-based-shape-memory-alloys"
+  },
+  {
+   "title": "Experimental and statistical analysis of the effect of reinforcement element Ni(K)Gr on the wear of Al/B4C/Ni(K)Gr metal matrix composite materials",
+   "journal": "Journal of Composite Materials",
+   "authors": "Engin NAS, Hasan GÖKKAYA",
+   "dept_authors": [
+    "Hasan GÖKKAYA"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3WpE3C_6/experimental-and-statistical-analysis-of-the-effect-of-reinforcement-element-nikgr-on-the-wear-of-alb4cnikgr-metal-matrix-composite-materials"
+  },
+  {
+   "title": "Analysis of freeze-drying behavior and mathematical modeling for dragon fruit (Hylocereus undatus) slices",
+   "journal": "JOURNAL OF THERMAL ANALYSIS AND CALORIMETRY",
+   "authors": "Yakup DAŞDEMİRLİ, Abdullah DAĞDEVİREN, Bahadır ACAR, Al Matourıdı Mahamat MANSOUR, Özgür İNANÇ",
+   "dept_authors": [
+    "Yakup DAŞDEMİRLİ"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0rCpCs_64/analysis-of-freeze-drying-behavior-and-mathematical-modeling-for-dragon-fruit-hylocereus-undatus-slices"
+  },
   {
    "title": "Kombucha-Derived Bacterial Cellulose Nanowhisker-Reinforced Electroblown Gelatin/PVA Nanofibrous Mats as Candidate Materials for Sustainable Food Packaging",
    "journal": "Polymers",
@@ -385,39 +418,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ8vD3O_15/atomistic-investigation-of-thermomechanical-deformation-behavior-of-400-k-and-500-k-monel-type-alloys-by-molecular-dynamics-simulation"
-  },
-  {
-   "title": "Behavior of Thermal Vibration for Piezoelectric Smart Sandwich Nanoplates With Anti‐Tetra‐Chiral Auxetic Metamaterial Core",
-   "journal": "ZAMM - Journal of Applied Mathematics and Mechanics / Zeitschrift für Angewandte Mathematik und Mechanik",
-   "authors": "Mehmet TAYYİP ÖZDEMİR, Muhammed SALİH GÜL, Turan DAŞ, İsmail ESEN",
-   "dept_authors": [
-    "Mehmet TAYYİP ÖZDEMİR"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJarCZG_82/behavior-of-thermal-vibration-for-piezoelectric-smart-sandwich-nanoplates-with-antitetrachiral-auxetic-metamaterial-core"
-  },
-  {
-   "title": "Temperature-dependent mechanical behavior of 81Cu-10Al-5Ni-4Fe shape memory alloy: a molecular dynamics study",
-   "journal": "MODELLING AND SIMULATION IN MATERIALS SCIENCE AND ENGINEERING",
-   "authors": "Bahadır FURKAN KINACI, Eyyüp TAŞKAYA, İsmail ESEN",
-   "dept_authors": [
-    "Bahadır FURKAN KINACI"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0nCpCr_59/temperature-dependent-mechanical-behavior-of-81cu-10al-5ni-4fe-shape-memory-alloy-a-molecular-dynamics-study"
-  },
-  {
-   "title": "Performance, Emission Characteristics, and Multi-Response Optimization of BaTiO3-Enhanced Cottonseed Biodiesel in a Diesel Engine",
-   "journal": "Sustainability Switzerland",
-   "authors": "Arif SAVAŞ, Ramazan ŞENER, Rahman ÇALHAN, Oğuzhan DER, Bulut Ozan CEYLAN, Samet USLU",
-   "dept_authors": [
-    "Samet USLU"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJSuCJK_59/performance-emission-characteristics-and-multi-response-optimization-of-batio3-enhanced-cottonseed-biodiesel-in-a-diesel-engine"
   }
  ]
 }
