@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:58:17+00:00",
+ "updated": "2026-12-25T09:08:45+00:00",
  "source": "https://unis.karabuk.edu.tr/birim/calismalar/makine-muhendisligi/id=2_Cp8uEJO_74",
  "unit": "Makine Mühendisliği",
  "years": [
@@ -22,19 +22,19 @@
   2026
  ],
  "makale": [
-  31,
+  32,
   35,
   29,
   44,
   40,
-  50,
+  52,
   52,
   72,
   83,
   91,
   120,
   160,
-  178,
+  177,
   192,
   199,
   237,
@@ -43,7 +43,7 @@
  "bildiri": [
   14,
   34,
-  31,
+  30,
   32,
   57,
   73,
@@ -57,26 +57,26 @@
   95,
   100,
   189,
-  73
+  74
  ],
  "toplam": [
-  48,
+  49,
   71,
-  61,
+  60,
   77,
   99,
-  131,
+  133,
   186,
   273,
   223,
   233,
   147,
   247,
-  246,
+  245,
   309,
-  317,
-  445,
-  297
+  316,
+  444,
+  299
  ],
  "endeks": {
   "SCI-E": [
@@ -96,7 +96,7 @@
    46,
    50,
    57,
-   52
+   53
   ],
   "SCI / SSCI": [
    3,
@@ -115,7 +115,7 @@
    10,
    9,
    10,
-   24
+   23
   ],
   "ESCI": [
    0,
@@ -144,7 +144,7 @@
    4,
    4,
    4,
-   11,
+   10,
    10,
    6,
    1,
@@ -163,7 +163,7 @@
    3,
    3,
    4,
-   3,
+   4,
    8,
    5,
    8,
@@ -175,12 +175,12 @@
    5
   ],
   "Diğer": [
-   18,
+   19,
    15,
    12,
    13,
    15,
-   13,
+   15,
    19,
    26,
    28,
@@ -195,20 +195,31 @@
   ]
  },
  "totals": {
-  "yayin": 3542,
-  "makale": 1824
+  "yayin": 3544,
+  "makale": 1826
  },
  "featured": [
   {
-   "title": "Catalytic Enhancement of Biodiesel Combustion via Nano Boron Oxide (B2O3): Experimental and RSM-Based Analysis in a CI Engine",
-   "journal": "Catalysts",
-   "authors": "Arif SAVAŞ, Samet USLU, Gonca USLU, Oğuzhan DER, Ali ERÇETİN, Ramazan ŞENER",
+   "title": "A novel cell-based dynamic model for countercurrent heat exchangers with thermal capacity, axial conduction, and heat loss effects",
+   "journal": "Journal of Thermal Analysis and Calorimetry",
+   "authors": "Felix HOLY, Erhan KAYABAŞI, Michel TEXTOR, Stefan LECHNER",
    "dept_authors": [
-    "Samet USLU"
+    "Erhan KAYABAŞI"
    ],
    "year": 2026,
    "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DpWvE38_61/catalytic-enhancement-of-biodiesel-combustion-via-nano-boron-oxide-b2o3-experimental-and-rsm-based-analysis-in-a-ci-engine"
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ4rCJSo_42/a-novel-cell-based-dynamic-model-for-countercurrent-heat-exchangers-with-thermal-capacity-axial-conduction-and-heat-loss-effects"
+  },
+  {
+   "title": "Temperature and grain boundary dependent tensile behavior of 90Mg-5Zn-5Al alloy: a molecular dynamics study",
+   "journal": "MULTIDISCIPLINE MODELING IN MATERIALS AND STRUCTURES",
+   "authors": "Eyyüp TAŞKAYA, Harun ÇUĞ, Bahadır FURKAN KINACI, İsmail ESEN, Mehmet AKİF ERDEN",
+   "dept_authors": [
+    "Bahadır FURKAN KINACI"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0mDp8p_46/temperature-and-grain-boundary-dependent-tensile-behavior-of-90mg-5zn-5al-alloy-a-molecular-dynamics-study"
   },
   {
    "title": "Non-covalent SDS adsorption at 2D-layered graphene nanoplatelet/epoxy interfaces: implications for dispersion and thermal/electrical transport in CFRP laminates",
@@ -231,6 +242,28 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4tC3W_31/experimental-and-numerical-investigation-of-joint-geometry-effects-on-the-mechanical-integrity-of-3d-printed-polymer-bonded-structures"
+  },
+  {
+   "title": "Improving rolling contact fatigue behavior in wheel–rail systems using a slag powder–oil mixture friction modifier",
+   "journal": "International Journal of Damage Mechanics",
+   "authors": "Ömer ÇÖLOVA, Khangardash ASGAROV, Hayrettin AHLATCI, Harun ÇUĞ",
+   "dept_authors": [
+    "Khangardash ASGAROV"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJOnC3G_21/improving-rolling-contact-fatigue-behavior-in-wheelrail-systems-using-a-slag-powderoil-mixture-friction-modifier"
+  },
+  {
+   "title": "Catalytic Enhancement of Biodiesel Combustion via Nano Boron Oxide (B2O3): Experimental and RSM-Based Analysis in a CI Engine",
+   "journal": "Catalysts",
+   "authors": "Arif SAVAŞ, Samet USLU, Gonca USLU, Oğuzhan DER, Ali ERÇETİN, Ramazan ŞENER",
+   "dept_authors": [
+    "Samet USLU"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DpWvE38_61/catalytic-enhancement-of-biodiesel-combustion-via-nano-boron-oxide-b2o3-experimental-and-rsm-based-analysis-in-a-ci-engine"
   },
   {
    "title": "The effect of different foam structures on the thermo-mechanical vibration of MEE smart nano plates",
@@ -310,17 +343,6 @@
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ0pDZ8_17/3d-wave-dispersion-analysis-of-sandwich-plates-with-gprl-reinforced-fgm-face-layers-containing-anti-tetrachiral-auxetic-metamaterials"
   },
   {
-   "title": "Impact of Zirconium Content on Phase Structure and Corrosion Properties of NiTi-Based Shape Memory Alloys",
-   "journal": "Journal of Materials Engineering and Performance",
-   "authors": "Badegül TUNÇAY, Harun ÇUĞ, Tansel TUNÇAY, Katarzyna CESARZ-ANDRACZKE, Dursun ÖZYÜREK",
-   "dept_authors": [
-    "Harun ÇUĞ"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4sCZK_57/impact-of-zirconium-content-on-phase-structure-and-corrosion-properties-of-niti-based-shape-memory-alloys"
-  },
-  {
    "title": "Experimental and statistical analysis of the effect of reinforcement element Ni(K)Gr on the wear of Al/B4C/Ni(K)Gr metal matrix composite materials",
    "journal": "Journal of Composite Materials",
    "authors": "Engin NAS, Hasan GÖKKAYA",
@@ -396,28 +418,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ8uDpO_75/investigating-the-thermomechanical-stability-and-vibration-of-curved-smart-sandwich-nanoplates-integrated-with-a-hexachiral-auxetic-core-and-magnetoelectroelastic-surface-layers"
-  },
-  {
-   "title": "Multifunctional nanosensors based on piezoelectric and magnetoelectric sandwich structures",
-   "journal": "Mechanics Based Design of Structures and Machines",
-   "authors": "Mustafa EROĞLU, Mehmet Akif KOÇ, İsmail ESEN",
-   "dept_authors": [
-    "İsmail ESEN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZCsDpK_95/multifunctional-nanosensors-based-on-piezoelectric-and-magnetoelectric-sandwich-structures"
-  },
-  {
-   "title": "Thermomechanical vibration behavior of novel embedded doubly curved sandwich plates with a metal foam core and hybrid metal/ceramic face layers",
-   "journal": "Acta Mechanica",
-   "authors": "Selman KAHRAMAN, Yusuf BAHÇACI, İsmail ESEN",
-   "dept_authors": [
-    "Selman KAHRAMAN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJOvCpS_2/thermomechanical-vibration-behavior-of-novel-embedded-doubly-curved-sandwich-plates-with-a-metal-foam-core-and-hybrid-metalceramic-face-layers"
   }
  ]
 }
