@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>MMT407 Laboratuvar Saatim</title>
+<meta name="robots" content="noindex,nofollow"><title>Laboratuvar Saatim | My Lab Time</title>
 <style>
 :root{--ink:#14232e;--mut:#526571;--line:#cfd9de;--bg:#eef3f5;--card:#fff;--ac:#0b5c7a;--bad:#a32c1c}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -25,35 +25,47 @@ dt{color:var(--mut)}dd{margin:0;font-weight:600}.n{margin-top:14px}.err{color:va
 <div id="out" aria-live="polite"></div>
 </main><script>
 // ---- DEĞİŞTİRİLEBİLİR AYARLAR ----
-const TARIH = "28 Aralık 2026 Pazartesi";            // örnek: "30 Aralık 2026 Çarşamba"
-const TARIH_EN = "Monday, 28 December 2026";         // örnek: "Wednesday, 30 December 2026"
-const YER = "B1-01 nolu laboratuvar";              // örnek: "Laboratuvar Binası, B101"
-const YER_EN = "Laboratory B1-01";
-const BASLANGIC = "11:40";
-const SURE_DK = 10;
-// Her satır bir grup (yalnızca öğrenci numaraları)
-const GRUPLAR = [
-  ["2010201538", "2010203011", "2010801518", "2110201002", "2110201006", "2110201008", "2110201015", "2110201016", "2110201020", "2110201023"],
-  ["2110201030", "2110201033", "2110201038", "2110201043", "2110201053", "2110201054", "2110201058", "2110201533", "2110201546", "2110201578"],
-  ["2110801502", "2110801549", "2110801573", "2110801574", "2110801577", "2210201002", "2210201004", "2210201006", "2210201007", "2210201008"],
-  ["2210201009", "2210201011", "2210201012", "2210201018", "2210201021", "2210201023", "2210201024", "2210201026", "2210201033", "2210201035"],
-  ["2210201036", "2210201037", "2210201040", "2210201042", "2210201043", "2210201044", "2210201045", "2210201046", "2210201048", "2210201049"],
-  ["2210201050", "2210201053", "2210201054", "2210201056", "2210201058", "2210201061", "2210201062", "2210201063", "2210201065", "2210201067"],
-  ["2210201262", "2210201505", "2210201513", "2210201520", "2210801502", "2210801517", "2210801519", "2210801528", "2210801552", "2210801554"],
-  ["2210801560", "2210801561", "2210801566", "2410201506", "2410201508", "2410201509"]
+// Her ders için: tarih, yer, başlangıç saati, grup süresi (dakika), gruplar (yalnızca öğrenci numaraları)
+const DERSLER = [
+ {kod: "MMT407",
+  tarih: "28 Aralık 2026 Pazartesi", tarih_en: "Monday, 28 December 2026",
+  yer: "B1-01 nolu laboratuvar", yer_en: "Laboratory B1-01",
+  baslangic: "11:40", sure_dk: 10,
+  gruplar: [
+    ["2010201538", "2010203011", "2010801518", "2110201002", "2110201006", "2110201008", "2110201015", "2110201016", "2110201020", "2110201023"],
+    ["2110201030", "2110201033", "2110201038", "2110201043", "2110201053", "2110201054", "2110201058", "2110201533", "2110201546", "2110201578"],
+    ["2110801502", "2110801549", "2110801573", "2110801574", "2110801577", "2210201002", "2210201004", "2210201006", "2210201007", "2210201008"],
+    ["2210201009", "2210201011", "2210201012", "2210201018", "2210201021", "2210201023", "2210201024", "2210201026", "2210201033", "2210201035"],
+    ["2210201036", "2210201037", "2210201040", "2210201042", "2210201043", "2210201044", "2210201045", "2210201046", "2210201048", "2210201049"],
+    ["2210201050", "2210201053", "2210201054", "2210201056", "2210201058", "2210201061", "2210201062", "2210201063", "2210201065", "2210201067"],
+    ["2210201262", "2210201505", "2210201513", "2210201520", "2210801502", "2210801517", "2210801519", "2210801528", "2210801552", "2210801554"],
+    ["2210801560", "2210801561", "2210801566", "2410201506", "2410201508", "2410201509"]
+  ]},
+ {kod: "MEE407",
+  tarih: "29 Aralık 2026 Salı", tarih_en: "Tuesday, 29 December 2026",
+  yer: "B1-01 nolu laboratuvar", yer_en: "Laboratory B1-01",
+  baslangic: "09:30", sure_dk: 10,
+  gruplar: [
+    ["1910212042", "2010212548", "2010212573", "2010212595", "2110212007", "2110212016", "2110212017", "2110212023", "2110212025", "2110212032"],
+    ["2110212033", "2110212034", "2110212037", "2110212046", "2110212053", "2110212057", "2110212062", "2110212063", "2110212550", "2110212569"],
+    ["2110212588", "2110212591", "2110212595", "2110212599", "2110212605", "2210212003", "2210212004", "2210212005", "2210212007", "2210212009"],
+    ["2210212010", "2210212012", "2210212014", "2210212019", "2210212022", "2210212026", "2210212029", "2210212033", "2210212038", "2210212041"],
+    ["2210212045", "2210212046", "2210212055", "2210212060", "2210212061", "2210212502", "2210212506", "2210212511", "2210212515", "2210212516"],
+    ["2210212532", "2210212559", "2210212569", "2210212578", "2210212580", "2210212581", "2210212585", "2310212031", "2310212503", "2310212505", "2310212517"]
+  ]}
 ];
 // ----------------------------------
-const T={tr:{ders:"MMT407 Makine Mühendisliği Laboratuvarı",h:"Laboratuvara saat kaçta geleceğim?",s:"Öğrenci numaranı yaz, saatini gör.",l:"Öğrenci numaran",b:"Saatimi göster",o:"English",g:"Grup",e:"Bitiş",d:"Tarih",y:"Yer",q:"Ayrıca duyurulacak",n:"Saatinden 5 dakika önce laboratuvarın önünde ol.",len:"Öğrenci numarası 10 haneli olmalı.",no:"Bu numara listede yok. Numaranı kontrol et. Doğruysa dersin hocasına haber ver."},
-en:{ders:"MMT407 Mechanical Engineering Laboratory",h:"What time is my lab session?",s:"Enter your student number to see your time.",l:"Your student number",b:"Show my time",o:"Türkçe",g:"Group",e:"Ends",d:"Date",y:"Place",q:"To be announced",n:"Be at the laboratory door 5 minutes before your time.",len:"A student number has 10 digits.",no:"This number is not on the list. Check it. If it is correct, contact the course instructor."}};
-let L="tr",shown=null;const $=i=>document.getElementById(i);
-const hm=k=>{const[a,b]=BASLANGIC.split(":").map(Number),m=a*60+b+k*SURE_DK;return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0")};
+const T={tr:{ders:"Makine Mühendisliği Laboratuvarı (MMT407 / MEE407)",h:"Laboratuvara saat kaçta geleceğim?",s:"Öğrenci numaranı yaz, saatini gör.",l:"Öğrenci numaran",b:"Saatimi göster",o:"English",g:"Grup",e:"Bitiş",d:"Tarih",y:"Yer",q:"Ayrıca duyurulacak",n:"Saatinden 5 dakika önce laboratuvarın önünde ol.",len:"Öğrenci numarası 10 haneli olmalı.",no:"Bu numara listede yok. Numaranı kontrol et. Doğruysa dersin hocasına haber ver."},
+en:{ders:"Mechanical Engineering Laboratory (MMT407 / MEE407)",h:"What time is my lab session?",s:"Enter your student number to see your time.",l:"Your student number",b:"Show my time",o:"Türkçe",g:"Group",e:"Ends",d:"Date",y:"Place",q:"To be announced",n:"Be at the laboratory door 5 minutes before your time.",len:"A student number has 10 digits.",no:"This number is not on the list. Check it. If it is correct, contact the course instructor."}};
+let L=new URLSearchParams(location.search).get("lang")==="en"?"en":"tr",shown=null;const $=i=>document.getElementById(i);
+const hm=(D,k)=>{const[a,b]=D.baslangic.split(":").map(Number),m=a*60+b+k*D.sure_dk;return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0")};
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;e.textContent=x;return e}
 function result(){const o=$("out"),t=T[L];o.replaceChildren();if(shown===null)return;const c=el("div","card","");
  if(shown.length!==10)c.append(el("p","err",t.len));
- else{const i=GRUPLAR.findIndex(g=>g.includes(shown));
-  if(i<0)c.append(el("p","err",t.no));
-  else{const d=document.createElement("dl");d.append(el("dt","",t.d),el("dd","",(L==="en"&&TARIH_EN)||TARIH||t.q),el("dt","",t.y),el("dd","",(L==="en"&&YER_EN)||YER||t.q));
-   c.append(el("p","g",t.g+" "+(i+1)),el("p","t",hm(i)),el("p","e",t.e+": "+hm(i+1)),d,el("p","n",t.n))}}
+ else{const D=DERSLER.find(d=>d.gruplar.some(g=>g.includes(shown))),i=D?D.gruplar.findIndex(g=>g.includes(shown)):-1,en=L==="en";
+  if(!D)c.append(el("p","err",t.no));
+  else{const d=document.createElement("dl");d.append(el("dt","",t.d),el("dd","",(en?D.tarih_en:D.tarih)||t.q),el("dt","",t.y),el("dd","",(en?D.yer_en:D.yer)||t.q));
+   c.append(el("p","g",D.kod+" · "+t.g+" "+(i+1)),el("p","t",hm(D,i)),el("p","e",t.e+": "+hm(D,i+1)),d,el("p","n",t.n))}}
  o.append(c)}
 function draw(){const t=T[L];document.documentElement.lang=L;for(const k of["ders","h","s","l","b"])$(k).textContent=t[k];$("lang").textContent=t.o;result()}
 $("f").onsubmit=e=>{e.preventDefault();shown=$("no").value.replace(/\D/g,"");$("no").blur();result();$("out").scrollIntoView({block:"nearest"})};
