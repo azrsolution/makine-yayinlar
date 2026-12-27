@@ -1,35 +1,39 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>Laboratuvar Saatim | My Lab Time</title>
+<meta name="robots" content="noindex,nofollow"><title>Laboratuvar Uygulama Programı | Makine Mühendisliği Bölümü</title>
 <style>
-:root{--ink:#14232e;--mut:#526571;--line:#cfd9de;--bg:#eef3f5;--card:#fff;--ac:#0b5c7a;--bad:#a32c1c}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:460px;margin:0 auto;padding:20px 18px 48px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--mut);font-size:15px}
-#lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:9px 14px;font:inherit;cursor:pointer}
-h1{font-size:29px;line-height:1.2;margin:26px 0 6px;text-wrap:balance}p{margin:0}
-form{margin:22px 0 0}label{display:block;font-weight:600;margin-bottom:8px}
-input{width:100%;font-family:inherit;font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;padding:14px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
-input::placeholder{color:#8a9aa4;font-weight:400}
-form button{width:100%;margin-top:12px;padding:15px;border:0;border-radius:10px;background:var(--ac);color:#fff;font-family:inherit;font-size:18px;font-weight:600;cursor:pointer}
-:focus-visible{outline:3px solid #6bb6d1;outline-offset:2px}
-#out{margin-top:22px}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
-.g{font-size:19px;font-weight:600;color:var(--ac)}.t{font-size:64px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
-.e{color:var(--mut)}dl{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
-dt{color:var(--mut)}dd{margin:0;font-weight:600}.n{margin-top:14px}.err{color:var(--bad);font-weight:600}
-</style></head><body><main>
-<div class="top"><span id="ders"></span><button id="lang" type="button"></button></div>
-<h1 id="h"></h1><p id="s"></p>
-<form id="f" novalidate><label for="no" id="l"></label>
-<input id="no" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="2210201000"><button id="b"></button></form>
+:root{--ink:#1b2430;--mut:#55606e;--line:#d3d8de;--navy:#17324d;--bad:#8f2419;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:620px;margin:0 auto;padding:0 20px}p,dl,dd,h1,h2,ul{margin:0}
+header{background:var(--navy);color:#fff}header .w{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px}
+.u{font:600 18px/1.3 var(--serif)}.d{font-size:15px;color:#d5dfe9}
+#lang{flex:none;border:1px solid #8ea3b7;background:none;color:#fff;border-radius:4px;padding:9px 13px;font:inherit;font-size:15px;cursor:pointer}
+h1{font:600 29px/1.25 var(--serif);color:var(--navy);margin-top:34px;text-wrap:balance}
+#c{margin-top:6px;color:var(--mut)}#s{margin-top:16px}
+form{margin-top:24px}label{display:block;font-weight:600;margin-bottom:7px}.r{display:flex;gap:10px}
+input{flex:1;min-width:0;font-family:inherit;font-size:20px;font-variant-numeric:tabular-nums;padding:12px 14px;border:1px solid #7f8b98;border-radius:4px;background:#fff;color:var(--ink)}
+input::placeholder{color:#76818d}
+form button{border:0;border-radius:4px;background:var(--navy);color:#fff;font-family:inherit;font-size:17px;font-weight:600;padding:12px 24px;cursor:pointer}
+form button:hover{background:#24496d}:focus-visible{outline:3px solid #7fb0dc;outline-offset:2px}
+#out:not(:empty){margin-top:28px}h2{font:600 20px/1.3 var(--serif);color:var(--navy)}
+dl{margin-top:10px;border-top:2px solid var(--navy)}dl div{display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--mut)}dd{font-weight:600}dd.t{font-size:27px;line-height:1.2;color:var(--navy);font-variant-numeric:tabular-nums}
+.err{color:var(--bad);border:1px solid currentColor;border-radius:4px;padding:13px 15px}
+#k{margin-top:36px}ul{padding:8px 0 48px 20px}li{margin-top:6px}
+@media(max-width:460px){.r{flex-direction:column}form button{padding:14px}}
+</style></head><body>
+<header><div class="w"><div><p class="u" id="u"></p><p class="d" id="d"></p></div><button id="lang" type="button"></button></div></header>
+<main class="w"><h1 id="h"></h1><p id="c"></p><p id="s"></p>
+<form id="f" novalidate><label for="no" id="l"></label><div class="r"><input id="no" inputmode="numeric" autocomplete="off" maxlength="14"><button id="b"></button></div></form>
 <div id="out" aria-live="polite"></div>
-</main><script>
+<h2 id="k"></h2><ul><li id="n1"></li><li id="n2"></li></ul></main>
+<script>
 // ---- DEĞİŞTİRİLEBİLİR AYARLAR ----
 // Her ders için: tarih, yer, başlangıç saati, grup süresi (dakika), gruplar (yalnızca öğrenci numaraları)
 const DERSLER = [
  {kod: "MMT407",
-  tarih: "28 Aralık 2026 Pazartesi", tarih_en: "Monday, 28 December 2026",
-  yer: "B1-01 nolu laboratuvar", yer_en: "Laboratory B1-01",
+  tarih: "28 Aralık 2026, Pazartesi", tarih_en: "Monday, 28 December 2026",
+  yer: "B1-01 No.lu Laboratuvar", yer_en: "Laboratory B1-01",
   baslangic: "11:40", sure_dk: 10,
   gruplar: [
     ["2010201538", "2010203011", "2010801518", "2110201002", "2110201006", "2110201008", "2110201015", "2110201016", "2110201020", "2110201023"],
@@ -42,8 +46,8 @@ const DERSLER = [
     ["2210801560", "2210801561", "2210801566", "2410201506", "2410201508", "2410201509"]
   ]},
  {kod: "MEE407",
-  tarih: "29 Aralık 2026 Salı", tarih_en: "Tuesday, 29 December 2026",
-  yer: "B1-01 nolu laboratuvar", yer_en: "Laboratory B1-01",
+  tarih: "29 Aralık 2026, Salı", tarih_en: "Tuesday, 29 December 2026",
+  yer: "B1-01 No.lu Laboratuvar", yer_en: "Laboratory B1-01",
   baslangic: "09:30", sure_dk: 10,
   gruplar: [
     ["1910212042", "2010212548", "2010212573", "2010212595", "2110212007", "2110212016", "2110212017", "2110212023", "2110212025", "2110212032"],
@@ -55,19 +59,19 @@ const DERSLER = [
   ]}
 ];
 // ----------------------------------
-const T={tr:{ders:"Makine Mühendisliği Laboratuvarı (MMT407 / MEE407)",h:"Laboratuvara saat kaçta geleceğim?",s:"Öğrenci numaranı yaz, saatini gör.",l:"Öğrenci numaran",b:"Saatimi göster",o:"English",g:"Grup",e:"Bitiş",d:"Tarih",y:"Yer",q:"Ayrıca duyurulacak",n:"Saatinden 5 dakika önce laboratuvarın önünde ol.",len:"Öğrenci numarası 10 haneli olmalı.",no:"Bu numara listede yok. Numaranı kontrol et. Doğruysa dersin hocasına haber ver."},
-en:{ders:"Mechanical Engineering Laboratory (MMT407 / MEE407)",h:"What time is my lab session?",s:"Enter your student number to see your time.",l:"Your student number",b:"Show my time",o:"Türkçe",g:"Group",e:"Ends",d:"Date",y:"Place",q:"To be announced",n:"Be at the laboratory door 5 minutes before your time.",len:"A student number has 10 digits.",no:"This number is not on the list. Check it. If it is correct, contact the course instructor."}};
+const T={tr:{u:"Karabük Üniversitesi",d:"Makine Mühendisliği Bölümü",h:"Laboratuvar Uygulama Programı",c:"Makine Mühendisliği Laboratuvarı (MMT407 / MEE407)",s:"Laboratuvar grubunuzu ve uygulama saatinizi öğrenmek için öğrenci numaranızı giriniz.",l:"Öğrenci Numarası",b:"Sorgula",o:"English",x:"Örn. ",r:"Uygulama Bilgileri",ders:"Ders",ad:"Makine Mühendisliği Laboratuvarı",g:"Grup",z:"Saat",t:"Tarih",y:"Yer",q:"Ayrıca duyurulacaktır",k:"Uygulama Esasları",n1:"Öğrencilerin, uygulama saatinden 5 dakika önce laboratuvar önünde hazır bulunmaları gerekmektedir.",n2:"Önceki grupların uygulama süresine bağlı olarak başlangıç saatlerinde kısa süreli gecikmeler yaşanabilir.",len:"Öğrenci numarası 10 haneden oluşmalıdır. Lütfen kontrol ederek yeniden giriniz.",no:"Girilen öğrenci numarası ders listelerinde bulunamamıştır. Lütfen numaranızı kontrol ediniz. Numaranız doğru ise dersin öğretim elemanı ile iletişime geçiniz."},
+en:{u:"Karabük University",d:"Department of Mechanical Engineering",h:"Laboratory Session Schedule",c:"Mechanical Engineering Laboratory (MMT407 / MEE407)",s:"Please enter your student number to view your laboratory group and session time.",l:"Student Number",b:"Search",o:"Türkçe",x:"e.g. ",r:"Session Details",ders:"Course",ad:"Mechanical Engineering Laboratory",g:"Group",z:"Time",t:"Date",y:"Venue",q:"To be announced",k:"Session Guidelines",n1:"Students are required to be present outside the laboratory 5 minutes before their session.",n2:"Start times may be subject to short delays depending on the duration of preceding sessions.",len:"A student number consists of 10 digits. Please check the number and try again.",no:"The student number entered was not found in the course lists. Please check the number. If it is correct, please contact the course instructor."}};
 let L=new URLSearchParams(location.search).get("lang")==="en"?"en":"tr",shown=null;const $=i=>document.getElementById(i);
 const hm=(D,k)=>{const[a,b]=D.baslangic.split(":").map(Number),m=a*60+b+k*D.sure_dk;return String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0")};
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;e.textContent=x;return e}
-function result(){const o=$("out"),t=T[L];o.replaceChildren();if(shown===null)return;const c=el("div","card","");
- if(shown.length!==10)c.append(el("p","err",t.len));
- else{const D=DERSLER.find(d=>d.gruplar.some(g=>g.includes(shown))),i=D?D.gruplar.findIndex(g=>g.includes(shown)):-1,en=L==="en";
-  if(!D)c.append(el("p","err",t.no));
-  else{const d=document.createElement("dl");d.append(el("dt","",t.d),el("dd","",(en?D.tarih_en:D.tarih)||t.q),el("dt","",t.y),el("dd","",(en?D.yer_en:D.yer)||t.q));
-   c.append(el("p","g",D.kod+" · "+t.g+" "+(i+1)),el("p","t",hm(D,i)),el("p","e",t.e+": "+hm(D,i+1)),d,el("p","n",t.n))}}
- o.append(c)}
-function draw(){const t=T[L];document.documentElement.lang=L;for(const k of["ders","h","s","l","b"])$(k).textContent=t[k];$("lang").textContent=t.o;result()}
+function result(){const o=$("out"),t=T[L],en=L==="en";o.replaceChildren();if(shown===null)return;
+ if(shown.length!==10){o.append(el("p","err",t.len));return}
+ const D=DERSLER.find(d=>d.gruplar.some(g=>g.includes(shown)));
+ if(!D){o.append(el("p","err",t.no));return}
+ const i=D.gruplar.findIndex(g=>g.includes(shown)),dl=document.createElement("dl");
+ for(const[a,b,c]of[[t.z,hm(D,i)+"–"+hm(D,i+1),"t"],[t.t,(en?D.tarih_en:D.tarih)||t.q],[t.y,(en?D.yer_en:D.yer)||t.q],[t.g,String(i+1)],[t.ders,D.kod+" "+t.ad]]){const r=document.createElement("div");r.append(el("dt","",a),el("dd",c,b));dl.append(r)}
+ o.append(el("h2","",t.r),dl)}
+function draw(){const t=T[L];document.documentElement.lang=L;document.title=t.h+" | "+t.d;for(const k of["u","d","h","c","s","l","b","k","n1","n2"])$(k).textContent=t[k];$("lang").textContent=t.o;$("no").placeholder=t.x+"2210201000";result()}
 $("f").onsubmit=e=>{e.preventDefault();shown=$("no").value.replace(/\D/g,"");$("no").blur();result();$("out").scrollIntoView({block:"nearest"})};
 $("no").oninput=()=>{if(shown!==null){shown=null;result()}};
 $("lang").onclick=()=>{L=L==="tr"?"en":"tr";draw()};draw();
