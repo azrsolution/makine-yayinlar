@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:55:57+00:00",
+ "updated": "2026-12-29T09:44:02+00:00",
  "source": "https://unis.karabuk.edu.tr/birim/calismalar/makine-muhendisligi/id=2_Cp8uEJO_74",
  "unit": "Makine Mühendisliği",
  "years": [
@@ -22,23 +22,23 @@
   2026
  ],
  "makale": [
-  32,
+  31,
   35,
   29,
   44,
   40,
+  51,
   52,
-  52,
-  73,
+  72,
   82,
   91,
   120,
   158,
-  176,
+  175,
   189,
   198,
-  235,
-  215
+  236,
+  218
  ],
  "bildiri": [
   14,
@@ -47,45 +47,45 @@
   32,
   57,
   73,
+  128,
+  186,
   129,
-  193,
-  131,
-  131,
+  130,
   25,
   83,
   55,
-  95,
-  100,
+  94,
+  99,
   188,
-  76
+  77
  ],
  "toplam": [
-  49,
+  48,
   71,
   60,
   77,
   99,
-  133,
-  186,
-  274,
-  222,
-  232,
+  132,
+  185,
+  265,
+  219,
+  231,
   146,
   246,
-  244,
-  305,
-  316,
-  441,
-  307
+  242,
+  304,
+  314,
+  442,
+  311
  ],
  "endeks": {
   "SCI-E": [
-   6,
+   5,
    11,
    11,
    21,
    11,
-   23,
+   22,
    16,
    23,
    21,
@@ -96,7 +96,7 @@
    45,
    50,
    56,
-   52
+   53
   ],
   "SCI / SSCI": [
    3,
@@ -106,14 +106,14 @@
    7,
    6,
    8,
-   7,
+   6,
    7,
    17,
    8,
    11,
    6,
    11,
-   9,
+   8,
    11,
    22
   ],
@@ -134,7 +134,7 @@
    15,
    8,
    4,
-   11
+   10
   ],
   "Scopus": [
    2,
@@ -151,9 +151,9 @@
    7,
    7,
    6,
-   6,
-   6,
-   4
+   7,
+   5,
+   5
   ],
   "TR Dizin": [
    2,
@@ -171,8 +171,8 @@
    13,
    12,
    16,
-   14,
-   5
+   15,
+   4
   ],
   "Diğer": [
    19,
@@ -195,10 +195,43 @@
   ]
  },
  "totals": {
-  "yayin": 3541,
+  "yayin": 3525,
   "makale": 1821
  },
  "featured": [
+  {
+   "title": "Experimental and numerical analysis of entropy generation in turbulent Fe3O4/H2O ferrofluid flow through a teardrop-dimpled tube under magnetic field",
+   "journal": "Experimental Heat Transfer",
+   "authors": "Abdullah DAĞDEVİREN",
+   "dept_authors": [
+    "Abdullah DAĞDEVİREN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ4sDZKs_56/experimental-and-numerical-analysis-of-entropy-generation-in-turbulent-fe3o4h2o-ferrofluid-flow-through-a-teardrop-dimpled-tube-under-magnetic-field"
+  },
+  {
+   "title": "Machine learning modeling of load-dependent friction and wear in MXene-reinforced 316 L stainless steel",
+   "journal": "Tribology International",
+   "authors": "Ahmet SONGÜL, Muhammet MEVLÜT KARACA, Mehmet AKİF ERDEN, Fatih GÜLTEKİN, Bahadır FURKAN KINACI, Safa POLAT",
+   "dept_authors": [
+    "Bahadır FURKAN KINACI"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ4rC3Wt_28/machine-learning-modeling-of-load-dependent-friction-and-wear-in-mxene-reinforced-316-l-stainless-steel"
+  },
+  {
+   "title": "Effects of Surface Treatment and Compatibilization on the Mechanical, Thermal and Tribological Properties of Coquina-Filled Polypropylene Composites",
+   "journal": "Materials",
+   "authors": "Aigul S. BUKANOVA, Zhannat KARESHOVA, Muhammet MEVLÜT KARACA, A. N. NAUASHEV, Fazilat B. KAİRLİYEVA, Saule BUKANOVA, Nagima KARABASSOVA, Yasin KANBUR, Amanzhan SAGİNAEV, г. А. ОРАЗОВА",
+   "dept_authors": [
+    "Muhammet MEVLÜT KARACA"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ4sCp0u_52/effects-of-surface-treatment-and-compatibilization-on-the-mechanical-thermal-and-tribological-properties-of-coquina-filled-polypropylene-composites"
+  },
   {
    "title": "Photovoltaic performance of carrier transport layer-free FASnI3-based perovskite solar cell: towards simpler and cost-effective solar cell designs",
    "journal": "Journal of Optics",
@@ -231,17 +264,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ4mCpS_66/data-driven-interpretation-of-wear-mechanisms-in-rare-earth-modified-fenicrmoal-high-entropy-alloys-via-hybrid-anomaly-analytics"
-  },
-  {
-   "title": "Thermomechanical postbuckled vibration response of doubly curved sandwich shallow shells with FGM core layer and hybrid face layers",
-   "journal": "Acta Mechanica",
-   "authors": "Yusuf BAHÇACI, Zehra ŞULE GARİP, İsmail ESEN",
-   "dept_authors": [
-    "Yusuf BAHÇACI"
-   ],
-   "year": 2026,
-   "index": "SCI",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DpSrC3W_82/thermomechanical-postbuckled-vibration-response-of-doubly-curved-sandwich-shallow-shells-with-fgm-core-layer-and-hybrid-face-layers"
   },
   {
    "title": "Novel static analysis of a rotary sinter cooling process for determination of temperature distribution and waste heat recovery potential to generate power with ORC",
@@ -396,28 +418,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DJWsCpC_90/thermo-mechanical-vibration-response-of-biocompatible-sandwich-nanoplates-with-a-metamaterial-hexachiral-auxetic-structure"
-  },
-  {
-   "title": "Corrosion and hydrogen evolution behaviour of powder metallurgy Mg-Cu composites in simulated body fluid",
-   "journal": "Journal of Materials Engineering and Performance",
-   "authors": "Rukiye TEKİN ÜNVER, Kenza DJEBARİ, Bilge DEMİR, Hayrettin AHLATCI, Cahit BİLGİ",
-   "dept_authors": [
-    "Bilge DEMİR"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3CoC3K_91/corrosion-and-hydrogen-evolution-behaviour-of-powder-metallurgy-mg-cu-composites-in-simulated-body-fluid"
-  },
-  {
-   "title": "Finite element method-based prediction and PROMETHEE-GAIA for multiobjective optimisation in SiAlON ceramic milling of Inconel 625 superalloys",
-   "journal": "PROCEEDINGS OF THE INSTITUTION OF MECHANICAL ENGINEERS PART E-JOURNAL OF PROCESS MECHANICAL ENGINEERING",
-   "authors": "Sedat GUVEN, Hasan GÖKKAYA, Ali Riza MOTORCU, Gokhan SUR",
-   "dept_authors": [
-    "Hasan GÖKKAYA"
-   ],
-   "year": 2026,
-   "index": "SCI",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0tEJOt_43/finite-element-method-based-prediction-and-promethee-gaia-for-multiobjective-optimisation-in-sialon-ceramic-milling-of-inconel-625-superalloys"
   }
  ]
 }
