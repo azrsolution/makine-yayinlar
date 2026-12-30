@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:44:02+00:00",
+ "updated": "2026-12-30T09:28:37+00:00",
  "source": "https://unis.karabuk.edu.tr/birim/calismalar/makine-muhendisligi/id=2_Cp8uEJO_74",
  "unit": "Makine Mühendisliği",
  "years": [
@@ -22,61 +22,61 @@
   2026
  ],
  "makale": [
-  31,
+  30,
   35,
   29,
   44,
   40,
   51,
   52,
-  72,
-  82,
+  71,
+  83,
   91,
-  120,
+  118,
   158,
-  175,
-  189,
-  198,
+  172,
+  190,
+  199,
   236,
-  218
+  216
  ],
  "bildiri": [
   14,
-  34,
+  36,
   30,
   32,
-  57,
+  54,
   73,
   128,
-  186,
+  180,
   129,
   130,
   25,
-  83,
+  79,
   55,
   94,
   99,
-  188,
-  77
+  187,
+  80
  ],
  "toplam": [
-  48,
-  71,
+  47,
+  73,
   60,
   77,
-  99,
+  96,
   132,
-  185,
-  265,
-  219,
+  184,
+  258,
+  220,
   231,
-  146,
-  246,
+  144,
   242,
-  304,
-  314,
-  442,
-  311
+  239,
+  308,
+  316,
+  441,
+  312
  ],
  "endeks": {
   "SCI-E": [
@@ -90,10 +90,10 @@
    23,
    21,
    40,
-   54,
+   53,
    34,
-   50,
-   45,
+   52,
+   44,
    50,
    56,
    53
@@ -134,7 +134,7 @@
    15,
    8,
    4,
-   10
+   9
   ],
   "Scopus": [
    2,
@@ -150,7 +150,7 @@
    1,
    7,
    7,
-   6,
+   7,
    7,
    5,
    5
@@ -164,41 +164,96 @@
    3,
    4,
    4,
-   8,
+   9,
    5,
-   8,
+   7,
    22,
-   13,
+   11,
    12,
-   16,
    15,
-   4
+   15,
+   5
   ],
   "Diğer": [
-   19,
+   18,
    15,
    12,
    13,
    15,
    15,
    19,
-   26,
+   25,
    28,
    19,
-   16,
+   18,
    16,
    18,
    11,
-   11,
+   12,
    9,
    6
   ]
  },
  "totals": {
-  "yayin": 3525,
-  "makale": 1821
+  "yayin": 3517,
+  "makale": 1815
  },
  "featured": [
+  {
+   "title": "Magnesium Hydroxide Nano Additives in 3rd Generation Biodiesel for Cleaner, More Efficient Engine Operation",
+   "journal": "Energy",
+   "authors": "Arif SAVAŞ, Samet USLU, Rahman ÇALHAN, Ahmet CANAN, Ramazan ŞENER",
+   "dept_authors": [
+    "Rahman ÇALHAN"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0qD3Cu_5/magnesium-hydroxide-nano-additives-in-3rd-generation-biodiesel-for-cleaner-more-efficient-engine-operation"
+  },
+  {
+   "title": "CeO2-Enhanced Diesel for Maritime Applications: Experimental Performance and Emissions Assessment with ANP-Based Risk Prioritization",
+   "journal": "Sustainability Switzerland",
+   "authors": "Arif SAVAŞ, Mehmet Serdar ÇELİK, Samet USLU, Ali ERÇETİN, Oğuzhan DER, Bulut Ozan CEYLAN",
+   "dept_authors": [
+    "Samet USLU"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJauCJa_95/ceo2-enhanced-diesel-for-maritime-applications-experimental-performance-and-emissions-assessment-with-anp-based-risk-prioritization"
+  },
+  {
+   "title": "Effect of Direct Aging on the Microstructure and Sustainable Milling Performance of L-PBF 17-4 PH Stainless Steel",
+   "journal": "Materials Research Express",
+   "authors": "Mustafa YİĞİT, Mahir AKGÜN, Halil DEMİR",
+   "dept_authors": [
+    "Halil DEMİR"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJOrC34_6/effect-of-direct-aging-on-the-microstructure-and-sustainable-milling-performance-of-l-pbf-17-4-ph-stainless-steel"
+  },
+  {
+   "title": "Combined impact of geometric and process-induced dual-grading on the mechanical performance of 3D-Printed TPMS meta-biomaterials",
+   "journal": "Journal of Reinforced Plastics and Composites",
+   "authors": "Abdulfettan NASİR, Abdurrahim TEMİZ",
+   "dept_authors": [
+    "Abdurrahim TEMİZ"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3aoCJC_36/combined-impact-of-geometric-and-process-induced-dual-grading-on-the-mechanical-performance-of-3d-printed-tpms-meta-biomaterials"
+  },
+  {
+   "title": "Parametric Optimization of Tensile Performance in mSLA-Fabricated Gyroid TPMS Structures Using Response Surface Methodology",
+   "journal": "Journal of Materials Engineering and Performance",
+   "authors": "Muhammet MEVLÜT KARACA, Fatih HUZEYFE ÖZTÜRK, Abdurrahim TEMİZ",
+   "dept_authors": [
+    "Fatih HUZEYFE ÖZTÜRK"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3OmCp8_43/parametric-optimization-of-tensile-performance-in-msla-fabricated-gyroid-tpms-structures-using-response-surface-methodology"
+  },
   {
    "title": "Experimental and numerical analysis of entropy generation in turbulent Fe3O4/H2O ferrofluid flow through a teardrop-dimpled tube under magnetic field",
    "journal": "Experimental Heat Transfer",
@@ -209,6 +264,39 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ4sDZKs_56/experimental-and-numerical-analysis-of-entropy-generation-in-turbulent-fe3o4h2o-ferrofluid-flow-through-a-teardrop-dimpled-tube-under-magnetic-field"
+  },
+  {
+   "title": "Analysis of freeze-drying behavior and mathematical modeling for dragon fruit (Hylocereus undatus) slices",
+   "journal": "Journal of Thermal Analysis and Calorimetry",
+   "authors": "Yakup DAŞDEMİRLİ, Abdullah DAĞDEVİREN, Bahadır ACAR, Mansour A. MAHAMAT, Özgür İNANÇ",
+   "dept_authors": [
+    "Yakup DAŞDEMİRLİ"
+   ],
+   "year": 2026,
+   "index": "SCI Expanded",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0rCpCs_64/analysis-of-freeze-drying-behavior-and-mathematical-modeling-for-dragon-fruit-hylocereus-undatus-slices"
+  },
+  {
+   "title": "Nonlinear free vibration of magneto–electro–elastic sandwich plates with auxetic cores under coupled thermo–electro–magnetic fields",
+   "journal": "Acta Mechanica",
+   "authors": "İsmail ESEN, Seyit ALİ KARA",
+   "dept_authors": [
+    "Seyit ALİ KARA"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E34uCZW_33/nonlinear-free-vibration-of-magnetoelectroelastic-sandwich-plates-with-auxetic-cores-under-coupled-thermoelectromagnetic-fields"
+  },
+  {
+   "title": "Multi-response optimization of fiber laser cutting parameters for improved cut quality and energy efficiency in ferritic stainless steel",
+   "journal": "Engineering Science and Technology an International Journal",
+   "authors": "Mustafa GÜNAY, Hakan YURTKURAN, Mehmet ERDİ KORKMAZ",
+   "dept_authors": [
+    "Mustafa GÜNAY"
+   ],
+   "year": 2026,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E34oC3W_88/multi-response-optimization-of-fiber-laser-cutting-parameters-for-improved-cut-quality-and-energy-efficiency-in-ferritic-stainless-steel"
   },
   {
    "title": "Machine learning modeling of load-dependent friction and wear in MXene-reinforced 316 L stainless steel",
@@ -242,17 +330,6 @@
    "year": 2026,
    "index": "SCI",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ4sCZKp_52/photovoltaic-performance-of-carrier-transport-layer-free-fasni3-based-perovskite-solar-cell-towards-simpler-and-cost-effective-solar-cell-designs"
-  },
-  {
-   "title": "Analysis of freeze-drying behavior and mathematical modeling for dragon fruit (Hylocereus undatus) slices",
-   "journal": "Journal of Thermal Analysis and Calorimetry",
-   "authors": "Yakup DAŞDEMİRLİ, Abdullah DAĞDEVİREN, Bahadır ACAR, Mansour A. MAHAMAT, Özgür İNANÇ",
-   "dept_authors": [
-    "Yakup DAŞDEMİRLİ"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0rCpCs_64/analysis-of-freeze-drying-behavior-and-mathematical-modeling-for-dragon-fruit-hylocereus-undatus-slices"
   },
   {
    "title": "Data-driven interpretation of wear mechanisms in rare-earth-modified FeNiCrMoAl high-entropy alloys via hybrid anomaly analytics",
@@ -299,17 +376,6 @@
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3SnDZW_58/thermal-buckling-and-vibrational-characteristics-of-curved-sandwich-nanoplates-featuring-antitrichiral-auxetic-core-and-graphenereinforced-foam-surface-layers"
   },
   {
-   "title": "Towards Sustainable Internal Combustion Engines: Optimization of Cobalt Oxide Nano-Additive Microalgae Biodiesel Blends for Emission Mitigation and Performance Enhancement",
-   "journal": "Fire",
-   "authors": "Arif SAVAŞ, Samet USLU, Oğuzhan DER, Gonca USLU, Ramazan ŞENER",
-   "dept_authors": [
-    "Samet USLU"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E30vCJa_24/towards-sustainable-internal-combustion-engines-optimization-of-cobalt-oxide-nano-additive-microalgae-biodiesel-blends-for-emission-mitigation-and-performance-enhancement"
-  },
-  {
    "title": "Mechanical, tribological and corrosion performance of Ti6Al4 V composites dual-reinforced with hydroxyapatite and 45S5 bioglass",
    "journal": "CANADIAN METALLURGICAL QUARTERLY",
    "authors": "Gul KARAALİOGLU, Yasin AKGÜL, Engin ÇEVİK, Alper İNCESU",
@@ -343,17 +409,6 @@
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJ4mDZC_29/investigation-of-the-mechanical-properties-of-abs-pluspla-composites-produced-by-3d-printing"
   },
   {
-   "title": "Design and Mechanical Characterization of Novel Hierarchical Dual-Zone Lattice Structures for Biomimetic Bone Scaffolds",
-   "journal": "Journal of the Mechanical Behavior of Biomedical Materials",
-   "authors": "Abdurrahim TEMİZ, Ahmet SERDAR GÜLDİBİ, Fatih HUZEYFE ÖZTÜRK, İsmail Aykut KARAMANLI",
-   "dept_authors": [
-    "Fatih HUZEYFE ÖZTÜRK"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E34uEJG_3/design-and-mechanical-characterization-of-novel-hierarchical-dual-zone-lattice-structures-for-biomimetic-bone-scaffolds"
-  },
-  {
    "title": "Experimental assessment of SWCNT-added waste cooking oil biodiesel–diesel blend in a single-cylinder diesel generator: performance, emissions, energy, exergy, sustainability, and exergoeconomic analyses",
    "journal": "Applied Thermal Engineering",
    "authors": "Murat Bertan PARİLTİ, Mehmet ÇELİK",
@@ -363,61 +418,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJKrCJG_44/experimental-assessment-of-swcnt-added-waste-cooking-oil-biodieseldiesel-blend-in-a-single-cylinder-diesel-generator-performance-emissions-energy-exergy-sustainability-and-exergoeconomic-analyses"
-  },
-  {
-   "title": "Enhanced photovoltaic solar harvesting via simultaneous single-axis automated tracking",
-   "journal": "Journal of Thermal Analysis and Calorimetry",
-   "authors": "Berkay SELAMOGLU, Selçuk SELİMLİ, Ertugrul ERDOGDU",
-   "dept_authors": [
-    "Selçuk SELİMLİ"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3GpCJG_15/enhanced-photovoltaic-solar-harvesting-via-simultaneous-single-axis-automated-tracking"
-  },
-  {
-   "title": "Ultrahigh strength–ductility synergy through a storage-capable defect architecture in equiatomic VCoNi",
-   "journal": "Scripta Materialia",
-   "authors": "Sezer PIÇAK",
-   "dept_authors": [
-    "Sezer PIÇAK"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJOoDZ8_47/ultrahigh-strengthductility-synergy-through-a-storage-capable-defect-architecture-in-equiatomic-vconi"
-  },
-  {
-   "title": "Magnesium Hydroxide Nano Additives in 3rd Generation Biodiesel for Cleaner, More Efficient Engine Operation",
-   "journal": "Energy",
-   "authors": "Arif SAVAŞ, Samet USLU, Rahman ÇALHAN, Ahmet CANAN, Ramazan ŞENER",
-   "dept_authors": [
-    "Rahman ÇALHAN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0qD3Cu_5/magnesium-hydroxide-nano-additives-in-3rd-generation-biodiesel-for-cleaner-more-efficient-engine-operation"
-  },
-  {
-   "title": "Improving rolling contact fatigue behavior in wheel–rail systems using a slag powder–oil mixture friction modifier",
-   "journal": "International Journal of Damage Mechanics",
-   "authors": "Ömer ÇÖLOVA, Khangardash ASGAROV, Hayrettin AHLATCI, Harun ÇUĞ",
-   "dept_authors": [
-    "Khangardash ASGAROV"
-   ],
-   "year": 2026,
-   "index": "SCI",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_EJOnC3G_21/improving-rolling-contact-fatigue-behavior-in-wheelrail-systems-using-a-slag-powderoil-mixture-friction-modifier"
-  },
-  {
-   "title": "Thermo-mechanical vibration response of biocompatible sandwich nanoplates with a metamaterial hexachiral auxetic structure",
-   "journal": "Mechanics Based Design of Structures and Machines",
-   "authors": "Ömer KARTALTEPE, Ali KAFALI, İsmail ESEN",
-   "dept_authors": [
-    "İsmail ESEN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DJWsCpC_90/thermo-mechanical-vibration-response-of-biocompatible-sandwich-nanoplates-with-a-metamaterial-hexachiral-auxetic-structure"
   }
  ]
 }
