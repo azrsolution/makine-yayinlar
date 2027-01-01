@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:33:21+00:00",
+ "updated": "2027-01-01T09:54:17+00:00",
  "source": "https://unis.karabuk.edu.tr/birim/calismalar/makine-muhendisligi/id=2_Cp8uEJO_74",
  "unit": "Makine Mühendisliği",
  "years": [
@@ -19,37 +19,39 @@
   2023,
   2024,
   2025,
-  2026
+  2026,
+  2027
  ],
  "makale": [
-  30,
-  32,
+  29,
+  31,
   24,
   41,
   38,
+  46,
   48,
-  49,
-  74,
+  73,
   77,
-  90,
-  117,
+  89,
+  116,
   154,
   170,
   177,
   197,
   234,
-  222
+  222,
+  4
  ],
  "bildiri": [
   14,
-  36,
+  35,
   28,
   32,
   55,
   73,
   128,
   193,
-  129,
+  130,
   130,
   24,
   83,
@@ -57,26 +59,28 @@
   95,
   100,
   187,
-  82
+  82,
+  0
  ],
  "toplam": [
-  47,
-  70,
+  46,
+  68,
   53,
   74,
   96,
-  129,
-  182,
-  275,
-  215,
-  231,
-  141,
+  127,
+  181,
+  274,
+  216,
+  230,
+  140,
   242,
   238,
   291,
   313,
-  437,
-  323
+  438,
+  323,
+  4
  ],
  "endeks": {
   "SCI-E": [
@@ -86,7 +90,7 @@
    20,
    11,
    21,
-   15,
+   14,
    22,
    18,
    40,
@@ -96,26 +100,28 @@
    45,
    49,
    56,
-   53
+   53,
+   0
   ],
   "SCI / SSCI": [
-   4,
    3,
+   2,
    3,
    5,
    7,
-   4,
+   2,
    7,
    7,
    7,
-   17,
-   8,
+   16,
+   7,
    11,
    6,
    12,
    8,
    11,
-   21
+   21,
+   4
   ],
   "ESCI": [
    0,
@@ -134,71 +140,119 @@
    14,
    9,
    2,
-   11
+   11,
+   0
   ],
   "Scopus": [
    2,
    4,
    3,
-   4,
+   3,
    4,
    4,
    6,
    11,
    10,
-   7,
+   6,
    1,
    7,
    7,
    6,
    6,
    7,
-   5
+   5,
+   0
   ],
   "TR Dizin": [
    3,
    1,
    1,
    3,
+   5,
+   7,
    4,
-   6,
-   4,
-   4,
+   3,
+   9,
    9,
    8,
-   8,
    26,
-   13,
+   14,
    14,
    17,
    15,
-   6
+   6,
+   0
   ],
   "Diğer": [
    16,
    13,
    7,
-   9,
+   10,
+   11,
    12,
-   13,
    17,
    29,
    33,
    18,
-   18,
+   19,
    14,
-   17,
+   16,
    9,
    11,
    9,
-   4
+   4,
+   0
   ]
  },
  "totals": {
-  "yayin": 3491,
-  "makale": 1774
+  "yayin": 3479,
+  "makale": 1770
  },
  "featured": [
+  {
+   "title": "Underfloor heating with TiO₂, MgO, and CuO nano-enhanced PCMs: An experimental assessment",
+   "journal": "APPLIED THERMAL ENGINEERING",
+   "authors": "Mehmet Onur KARAAĞAÇ, Hussain Ali Omer OHEİDA, Alper ERGÜN",
+   "dept_authors": [
+    "Alper ERGÜN"
+   ],
+   "year": 2027,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ4oCp0q_44/underfloor-heating-with-tio-mgo-and-cuo-nano-enhanced-pcms-an-experimental-assessment"
+  },
+  {
+   "title": "Comparative analysis of mass and energy balance model for iron ore reduction using coke and syngas in blast furnace",
+   "journal": "Powder Technology",
+   "authors": "Natalia Ramos GONCALVES, Kavin RAVİCHANDRAN, Mutlucan BAYAT, Pasquale Daniele CAVALİERE, Sai Nikhil ALLAM",
+   "dept_authors": [
+    "Mutlucan BAYAT"
+   ],
+   "year": 2027,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0qCZ4q_24/comparative-analysis-of-mass-and-energy-balance-model-for-iron-ore-reduction-using-coke-and-syngas-in-blast-furnace"
+  },
+  {
+   "title": "Crack onset at mechanically interlocked multi-material interfaces in material extrusion: A finite fracture mechanics master curve",
+   "journal": "Extreme Mechanics Letters",
+   "authors": "Fatih HUZEYFE ÖZTÜRK",
+   "dept_authors": [
+    "Fatih HUZEYFE ÖZTÜRK"
+   ],
+   "year": 2027,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0pC3Wt_22/crack-onset-at-mechanically-interlocked-multi-material-interfaces-in-material-extrusion-a-finite-fracture-mechanics-master-curve"
+  },
+  {
+   "title": "Design optimization and performance evaluation of an industrial burner prototype",
+   "journal": "Heat and Mass Transfer Waerme Und Stoffuebertragung",
+   "authors": "Fatih YILMAZ, Ahmet FATİH YILMAZ",
+   "dept_authors": [
+    "Ahmet FATİH YILMAZ"
+   ],
+   "year": 2027,
+   "index": "SCI",
+   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0tCpOq_76/design-optimization-and-performance-evaluation-of-an-industrial-burner-prototype"
+  },
   {
    "title": "Gate-to-grave life cycle environmental and economic evaluation of third-generation microalgae-based biodiesel toward net-zero strategies",
    "journal": "Ships and Offshore Structures",
@@ -299,17 +353,6 @@
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0nC3Wv_22/integrated-demrsm-analysis-of-impact-velocity-in-vibratory-peening-parametric-effects-and-process-optimization"
   },
   {
-   "title": "Experimental and numerical investigation of joint geometry effects on the mechanical integrity of 3D-printed polymer bonded structures",
-   "journal": "International Journal of Mechanics and Materials in Design",
-   "authors": "Fatih HUZEYFE ÖZTÜRK, Muhammet MEVLÜT KARACA, Ahmet FATİH YILMAZ, Ali KAFALI",
-   "dept_authors": [
-    "Fatih HUZEYFE ÖZTÜRK"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_DZ4tC3W_31/experimental-and-numerical-investigation-of-joint-geometry-effects-on-the-mechanical-integrity-of-3d-printed-polymer-bonded-structures"
-  },
-  {
    "title": "The effect of different foam structures on the thermo-mechanical vibration of MEE smart nano plates",
    "journal": "Archive of Applied Mechanics",
    "authors": "Muhammet MEVLÜT KARACA, İsmail ESEN",
@@ -385,39 +428,6 @@
    "year": 2026,
    "index": "SCI Expanded",
    "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3aoCJC_36/combined-impact-of-geometric-and-process-induced-dual-grading-on-the-mechanical-performance-of-3d-printed-tpms-meta-biomaterials"
-  },
-  {
-   "title": "Analysis of freeze-drying behavior and mathematical modeling for dragon fruit (Hylocereus undatus) slices",
-   "journal": "Journal of Thermal Analysis and Calorimetry",
-   "authors": "Yakup DAŞDEMİRLİ, Abdullah DAĞDEVİREN, Bahadır ACAR, Mansour A. MAHAMAT, Özgür İNANÇ",
-   "dept_authors": [
-    "Yakup DAŞDEMİRLİ"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ0rCpCs_64/analysis-of-freeze-drying-behavior-and-mathematical-modeling-for-dragon-fruit-hylocereus-undatus-slices"
-  },
-  {
-   "title": "Experimental and numerical analysis of entropy generation in turbulent Fe3O4/H2O ferrofluid flow through a teardrop-dimpled tube under magnetic field",
-   "journal": "EXPERIMENTAL HEAT TRANSFER",
-   "authors": "Abdullah DAĞDEVİREN",
-   "dept_authors": [
-    "Abdullah DAĞDEVİREN"
-   ],
-   "year": 2026,
-   "index": "SCI Expanded",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_CJ4sDZKs_56/experimental-and-numerical-analysis-of-entropy-generation-in-turbulent-fe3o4h2o-ferrofluid-flow-through-a-teardrop-dimpled-tube-under-magnetic-field"
-  },
-  {
-   "title": "Synthesis and characterization of p-type Ca2.5Ag0.3Nd0.2Co4O9 thermoelectric materials for high-temperature aerospace applications",
-   "journal": "Journal of the Korean Ceramic Society",
-   "authors": "Enes KILINÇ, Fatih UYSAL, Mucahit Abdullah SARİ, Huseyin KURT, Erdal CELİK",
-   "dept_authors": [
-    "Enes KILINÇ"
-   ],
-   "year": 2026,
-   "index": "SCI",
-   "url": "https://unis.karabuk.edu.tr/yayin-detay/2_E3CsEJa_42/synthesis-and-characterization-of-p-type-ca25ag03nd02co4o9-thermoelectric-materials-for-high-temperature-aerospace-applications"
   }
  ]
 }
